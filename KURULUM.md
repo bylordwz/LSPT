@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.10.3 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.10.4 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.10.4):**
+- **Sadeleştirilmiş Ayarlar & Kilitli Ortak Oyun:** Ayarlar'dan geliştiriciye özel "Güncelleme yayınla" bölümü kaldırıldı (yalnızca güncelleme denetleme ve uygulama kaldı). Geliştirme aşamasındaki ortak oyun (`Oda aç`, `Odaya katıl`) kilitlendi ve `LSPDFROrtak.dll` eklentisi halka açık dağıtımdan çıkarıldı.
 
 **Yeni (0.10.3):**
 - **Dahili otomatik güncelleme (`bylordwz/lspt`):** Program açılışında GitHub Releases üzerinden yeni sürüm olup olmadığını kendiliğinden denetler, yeni sürüm çıktığında SHA-256 ve antivirüs doğrulamasıyla tek tıkla günceller.
@@ -110,7 +113,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `90096A04EBC64415240D960E7431616D3B3BDA5B738607D62E312B59D6963B1D`
+   `BA02C0E1FB2DC603058AA8003E0E05113EF85A0DC764AD4F3473804B79DCD39B`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm (ör. `LSPDFR Ortak.exe`) varsa önce o programı kapat, sonra yenisini
