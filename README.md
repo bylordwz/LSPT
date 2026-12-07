@@ -1,12 +1,12 @@
-# LSPT — Mod Yöneticisi ve Profil Aracı (v0.10.3)
+# LSPT — Mod Yöneticisi ve Profil Aracı (v0.10.4)
 
 GTA V Legacy (LSPDFR) için tek dosya, kurulum gerektirmeyen Windows mod yöneticisi ve profil aracı.
 
 ## İndir
 
-- **Son sürüm:** [Releases sayfasından indir (0.10.3)](https://github.com/bylordwz/LSPT/releases/latest)
-  - LSPT-0.10.3.zip — LSPT.exe, KURULUM.md ve LISANSLAR.txt birlikte (önerilen)
-  - LSPT.exe — tek dosya çalıştırılabilir sürüm (SHA-256: 90096A04EBC64415240D960E7431616D3B3BDA5B738607D62E312B59D6963B1D)
+- **Son sürüm:** [Releases sayfasından indir (0.10.4)](https://github.com/bylordwz/LSPT/releases/latest)
+  - LSPT-0.10.4.zip — LSPT.exe, KURULUM.md ve LISANSLAR.txt birlikte (önerilen)
+  - LSPT.exe — tek dosya çalıştırılabilir sürüm (SHA-256: BA02C0E1FB2DC603058AA8003E0E05113EF85A0DC764AD4F3473804B79DCD39B)
 - **Gereksinim:** Windows 10 / 11 (64 bit, .NET Framework 4.7.2 hazır gelir) ve GTA V Legacy.
 
 ## Öne Çıkan Özellikler
@@ -15,6 +15,7 @@ GTA V Legacy (LSPDFR) için tek dosya, kurulum gerektirmeyen Windows mod yöneti
 - **OpenIV olmadan kurulum (LML + RageOpenV):** Değiştirme ve DLC (.oiv / dlc.rpf) paketlerini, Türk siren (.oac + .wav → .awc) ve yerel araç klasörlerini mods\ kopyalamadan LML ile kurar ve tek tıkla iz bırakmadan kaldırır.
 - **Resmi Mod Kataloğu & Güvenlik:** Mod dosyaları bu depoda barındırılmaz; her mod kendi resmi kaynağından alınır ve kurulmadan önce antivirüs (Kaspersky / Windows Defender) taramasından geçer.
 - **Dahili Otomatik Güncelleme:** Yeni sürüm çıktığında SHA-256 ve antivirüs doğrulamasıyla uygulama içinden güncellenir (ylordwz/lspt).
+- **Ortak Oyun:** Geliştirme aşamasında olduğu için şu an kilitlidir (yakında).
 
 ## Kurulum ve Lisanslar
 

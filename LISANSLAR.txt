@@ -1,4 +1,4 @@
-﻿Los Santos Polis Teşkilatı (LSPT) 0.10.3 — üçüncü taraf lisansları
+﻿Los Santos Polis Teşkilatı (LSPT) 0.10.4 — üçüncü taraf lisansları
 =================================================================
 
 LSPT.exe, modları sitelerin kendi indirme düğmesiyle indirebilmek için Microsoft Edge WebView2
