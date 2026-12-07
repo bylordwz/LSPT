@@ -1,0 +1,181 @@
+# Los Santos Polis Teşkilatı (LSPT) 0.10.3 — Kurulum
+
+Bu klasörde üç dosya var:
+
+- `LSPT.exe` — programın kendisi. Kurulum istemez, tek dosyadır.
+- `KURULUM.md` — bu not.
+- `LISANSLAR.txt` — programın içindeki Microsoft bileşeninin (Edge WebView2) lisansı.
+
+**Ne işe yarar:** GTA V'in LSPDFR polis modunu iki kişi Radmin VPN üzerinden birlikte oynamak için.
+Odaya katılınca oda sahibinin ek modları (eklentilerin ve çağrıların `lspdfr\audio` sesleri dahil) sana iner;
+oyunda birbirinizi görürsünüz (karakter, araç, siren, ateş). Şimdilik çağrılar herkese ayrı gelir; ortak çağrı
+ve kovalamaca sonraki sürümlerde.
+
+**Mod kataloğu.** Programın solundaki **Mod kataloğu** sayfasında Türk polis, PÖH, JÖH ve jandarma
+kıyafetleri, Türk polis araçları, siren ve plakalar, gerçekçi grafik ve en sevilen LSPDFR eklentileri var.
+Bir modun **İndir ve kur** düğmesine basınca program dosyayı resmi sitesinden kendisi indirir, virüs
+taramasından geçirir (Kaspersky ya da Windows Defender) ve doğru yere kurar; gerektirdiği modları da sorup
+önce onları kurar. Alttaki **Önce bunları indir ve kur**, "Önce bunlar" listesinde eksik olanların hepsini
+sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabilirsin). Programın indiremediklerini
+(NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
+basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
+kurduğu modlar sana zaten iner.
+
+**Yeni (0.10.3):**
+- **Dahili otomatik güncelleme (`bylordwz/lspt`):** Program açılışında GitHub Releases üzerinden yeni sürüm olup olmadığını kendiliğinden denetler, yeni sürüm çıktığında SHA-256 ve antivirüs doğrulamasıyla tek tıkla günceller.
+- **`lcpdfr.com` yeni arayüz desteği:** Yeni `lcpdfr.com` indirme düğmesi (`Download this file`) ve dosya seçim penceresi (`Download your files` — ör. EUP'ta `EUP_L_O_8.3_LML_Package.zip`) otomatik seçilir; yalnızca site CAPTCHA (Security Check) çıkarırsa pencere öne gelir, indirme başlayınca kendiliğinden gizlenir.
+
+**Yeni (0.10.0):**
+- **OpenIV olmadan EUP Law & Order ve DLC `.oiv` kurulumu:** Altyapı listesinde **OpenIV** yerine açık kaynaklı **RageOpenV** (`RageOpenV.asi`, GitHub'dan tek tıkla iner) eklendi. Hazır `dlc.rpf` + `dlclist.xml` ekleyen `.oiv` paketleri (ör. **EUP Law & Order**) artık OpenIV kurmadan doğrudan LML'e (`<DlcRpf>`) dönüştürülüp kurulur, `mods\` klasörü için gigabaytlarca `update.rpf` kopyalamaz ve **Kaldır** ile tek tuşla temizlenir.
+- **LML algılama ve temizlik düzeltmesi:** Yalnız `lml\mods.xml` kalmış ama `vfs.dll` eksik olan oyun klasörleri artık yanlışlıkla "LML kurulu" sayılmaz; LML modları kaldırılırken `lml\mods.xml` kaydı da eksiksiz temizlenir.
+
+**Yeni (0.9.0):**
+- **Toplu mod kaldırma:** **Mod kataloğu** sayfasının sağ üstüne **Toplu kaldır…** eklendi. Panelden kurulu modları tek pencerede işaretleyip (tümü ya da yalnızca ilgili bölüm) bağımlılık sırasına göre tek seferde doğrudan silebilirsin.
+- **Daha fazla Türk polis ve TR aracı:** **Mod kataloğu → Araçlar** bölümüne 16 yeni resmi mod eklendi (toplam 21 araç): Fiat Doblo 2017 Polis (ELS), VW Amarok Jandarma, VW Touran Polis, Škoda Octavia Polis, BMW Türk Polisi, BMW X1 Asayiş, Yunus Polisi Motosikleti, Türk Polis Akrep, Otokar Kobra (PÖH), Türk Trafik Polisi, Opel Insignia 2016 Yeni Polis, Mitsubishi L200 UMKE (ELS), Togg T10X, Togg T10F, Tofaş Doğan SLX ve Tofaş Kartal.
+- **Yerel araç klasörü taşıma (kopyalamadan):** **Mod kataloğu → Klasörden araç taşı…** ile bilgisayarındaki add-on araç klasörlerini (FiveM/GTA V `data/*.meta` + `stream/*.yft,*.ytd`) kopyalamadan doğrudan `lml\` altına taşıyıp `.meta` dosyalarını çakışmasız tek pakette birleştirebilirsin; paket **Mod kataloğu → Araçlar** altında görünür ve tek tıkla kaldırılabilir.
+
+**Yeni (0.8.0):**
+- **Yeni ad:** Programın adı artık **Los Santos Polis Teşkilatı (LSPT)** (`LSPT.exe`). Eski `LSPDFR Ortak` verileri, profilleri ve ayarları `%LOCALAPPDATA%\LSPDFR Ortak\` altında aynen korunur.
+- **Katalogda doğrudan silme:** Mod kataloğundan bir modu **Kaldır** dediğinde dosyaları artık yedeğe ya da Geri Dönüşüm Kutusu'na atılmadan doğrudan silinir (üzerine yazılan eski kullanıcı dosyaları varsa geri konur).
+- **Ayarlar ve uygulama güncellemeleri:** Sol menüde **Temizlik** altına **Ayarlar** sekmesi eklendi (**Güncelleme**, **Genel**, **Oyun ve Ağ**, **Hakkında**). Geliştirici **Ayarlar → Güncelleme** içinden GitHub Releases'ta yeni sürüm yayınladığında (ya da `surum.json` güncellendiğinde), aynı kaynağı kullanan diğer LSPT kullanıcılarının sol alt sürüm numarasının yanında tıklanabilir güncelleme uyarı rozeti çıkar. Yeni sürüm indirilirken SHA-256 ve antivirüs (Kaspersky / Defender) doğrulamasından geçer.
+
+**Yeni (0.7.0):**
+- **OpenIV olmadan .oiv kurulumu:** Dosya değiştiren `.oiv` paketlerini (ör. MSTB parlak lambalar, Realistic Blood V) program OpenIV gerekmeden doğrudan LML paketine çevirip kurar ve **Kaldır** ile iz bırakmadan siler. Yalnız oyuna yeni DLC paketi (`dlc.rpf` / `dlclist.xml`) ekleyen paketler (EUP, NaturalVision gibi) için OpenIV gerekir.
+- **Türk Siren Sesleri otomatik kurulumu:** OpenIV ses biçiminde (`.oac` + `.wav`) gelen siren paketleri artık doğrudan GTA V'in `.awc` ses bankasına derlenip LML ile tek tuşla kurulur.
+- **Oyun sürümü uyumluluğu:** Program kurulu `GTA5.exe` sürümünü kendisi okur; Script Hook V ve Gameconfig'te oyunun sürümüne uygun olanı seçer, eski/uyumsuz sürüm varsa uyarır. Gameconfig artık giriş gerektirmeden resmi GitHub sayfasından iner; RDE paketindeki bilinen `install.xml` hatası ve Heap Adjuster'ın bellek sınırı (1500 MB) otomatik ayarlanır.
+- **Tek tık indirme düzeltmesi:** Script Hook V (`dev-c.com`) ve `gta5-mods.com`'da yeni sekme açtığı için tarayıcı penceresine düşen indirmeler artık doğrudan arka planda iner.
+
+**Yeni (0.6.0): Program modları kendisi indirir.**
+- GitHub, bejoijo.com ve gtainside.com'daki dosyaları doğrudan; lcpdfr.com, gta5-mods.com ve dev-c.com'dakileri
+  programın içindeki küçük tarayıcıyla, sitenin kendi indirme düğmesine basarak indirir. Bu tarayıcı Windows'taki
+  Microsoft Edge WebView2'dir (Windows 10/11'de hazır gelir); yoksa program söyler, **Sayfayı aç** ile devam edersin.
+- **lcpdfr.com girişi:** lcpdfr dosyaları ücretsiz üyelik ister. İlk lcpdfr indirmesinde programın içinde lcpdfr'ın
+  kendi giriş sayfası açılır; şifreni oraya sen yazarsın. Program şifreni görmez ve kaydetmez. "Remember me"yi
+  işaretlersen bir daha sorulmaz. Katalogdaki **Çıkış yap** bu oturumu siler.
+- Bilmen gereken: lcpdfr'ın kuralları otomatik programların indirme sayfalarına girmesini istemiyor. Program
+  kendini tanıtır, acele etmez (adımlar arasında bekler) ve yalnız senin seçtiğin ya da kurulu modlarını indirir;
+  yine de hesabına bir yaptırım gelme ihtimali düşük de olsa var. İstemezsen giriş yapma; lcpdfr modlarını
+  **Sayfayı aç**'tan kendin indirirsin.
+- gtainside.com'dan indirmek sitenin kullanım şartlarını kabul etmek sayılıyor; program ilk seferde sorar.
+- Bir site "robot musun" doğrulaması isterse program onu çözmez: pencereyi gösterir, düğmeye sen basarsın.
+
+**Kendiliğinden kurma ve güncelleme.** Katalogdaki "Modlar AÇIK'ken kendiliğinden kur ve güncelle" kutusu
+işaretliyken (ilk açılışta işaretli) ve modlar **AÇIK**'ken program:
+- kurulu modların yeni sürümü çıktı mı diye 6 saatte bir resmi sitelerine bakar (lcpdfr.com, github.com,
+  gta5-mods.com, bejoijo.com, dev-c.com); yalnız sürüm numarasını okur, senden hiçbir bilgi göndermez;
+- yenisini ve başka bir modun gerektirdiklerini (ör. RAGENativeUI) kendisi indirip kurar; lcpdfr modları için
+  bir kez giriş yapmış olman gerekir;
+- senin İndirilenler'e indirdiğin katalog dosyalarını **Kur**'a basmadan kurar;
+- her dosyayı önce virüs taramasından geçirir; senin seçmen gereken bir şey varsa (OpenIV paketi, aynı aracı
+  değiştiren iki mod) kurmaz, katalogda sana bırakır.
+
+Modlar **KAPALI**'yken hiçbir şey kurulmaz. İstemezsen kutuyu kaldır.
+
+---
+
+## Senin yapacakların (kısa)
+
+1. Yapay zekâna bu dosyayı okut: "KURULUM.md'yi oku ve adımları uygula" de. Aşağıdaki "Yapay zekâ için"
+   bölümü onun için yazıldı.
+2. LSPDFR 0.4.9'u **lcpdfr.com**'dan indir. Ücretsiz üyelik ister; siteye giriş yapıp indirmeyi sen yaparsın.
+3. Radmin VPN'de oda sahibinin ağına katıl. Ağ adını ve şifresini o verecek.
+4. `LSPT.exe`'yi aç → **Odaya katıl** → oda sahibinin gönderdiği **adres, kapı, oda kodu**nu yaz,
+   adını yaz → **Bağlan** → **İndir ve yerleştir** → **LSPDFR'ı başlat**.
+5. RAGE Plugin Hook ilk açılışta "Settings" penceresi açar: hiçbir şeyi değiştirme, **Save and launch**'a bas.
+6. Oyunda her zamanki gibi göreve çık. Oda sahibi haritada işaretle görünür; yaklaşınca karakteri belirir.
+
+**Bilmen gerekenler**
+
+- Windows "Windows kişisel bilgisayarınızı korudu" derse: **Ek bilgi → Yine de çalıştır**. Program imzasız
+  olduğu için çıkar.
+- Antivirüsü ya da güvenlik duvarını kapatma; gerek yok. Sen odaya dışarıya doğru bağlanırsın.
+- Oyun `Program Files` içindeyse ve program "erişim reddedildi" derse: exe'ye sağ tık → **Yönetici olarak çalıştır**.
+- "Ortak oyunu tek başıma dene" kutusu tek bilgisayarda deneme içindir; arkadaşla oynarken işaretleme.
+- Oyun boyunca program açık kalsın; **Odadan ayrıl**'a basma (basarsan oyunda birbirinizi göremezsiniz).
+  Bağlantı koparsa oyunu kapatmadan programda yeniden **Bağlan**'a basman yeter.
+- Ortak oyunda ESC ve P oyunu durdurmasın diye kapalıdır; menü gerekirse **Shift+ESC** (o sırada oyun durur).
+- Alt-Tab yapınca da oyun durmasın: GTA ayarlarında **Pause Game On Focus Loss** kapalı olsun.
+- Sorun çıkarsa bakılabilsin diye program, odadayken günlüklerini (programın, oyun içi eklentinin ve RAGE
+  Plugin Hook'un kayıtları) oda sahibine gönderir. İstemezsen **Odaya katıl** sayfasındaki "günlüklerimi oda
+  sahibine gönder" kutusunu kaldır.
+- FiveM'e girmeden önce programda **Modlar → KAPAT**'a bas (LSPDFR oyun klasöründen çekilir).
+  LSPDFR'a dönmek için **AÇ**.
+- Modların `%LOCALAPPDATA%\LSPDFR Ortak\profiller` içinde durabilir; bu klasörü silme.
+
+---
+
+## Yapay zekâ (Antigravity vb.) için adımlar
+
+Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın sonucunu kullanıcıya kısaca bildir.
+Yapmaman gerekenler bölümün sonunda.
+
+1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
+   `90096A04EBC64415240D960E7431616D3B3BDA5B738607D62E312B59D6963B1D`
+   Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
+2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
+   `Masaüstü\LSPT\`. Eski bir sürüm (ör. `LSPDFR Ortak.exe`) varsa önce o programı kapat, sonra yenisini
+   kullan; ayarlar ve modlar `%LOCALAPPDATA%\LSPDFR Ortak\` içinde kalır, yeni sürüm onları aynen kullanır. İstersen masaüstüne exe için kısayol oluştur. Başka bir şey kurmak gerekmez
+   (.NET Framework 4.7.2 Windows 10/11'de hazır gelir).
+3. **GTA V Legacy klasörünü bul.** İçinde `GTA5.exe` olan klasör:
+   - Steam: `HKCU\Software\Valve\Steam` → `SteamPath`; diğer kitaplıklar `steamapps\libraryfolders.vdf`
+     içinde; klasör `steamapps\common\Grand Theft Auto V`.
+   - Epic: `C:\ProgramData\Epic\EpicGamesLauncher\Data\Manifests\*.item` dosyalarından "Grand Theft Auto V"
+     geçeninin `InstallLocation` değeri.
+   - Rockstar: `HKLM\SOFTWARE\WOW6432Node\Rockstar Games\Grand Theft Auto V` → `InstallFolder`.
+
+   Klasörde `GTA5.exe` yok da yalnız `GTA5_Enhanced.exe` varsa bu Enhanced sürümüdür: LSPDFR onda çalışmaz,
+   Legacy sürümü gerekir. Kullanıcıya söyle.
+4. **Oyun sürümünü denetle.** `(Get-Item "<oyun klasörü>\GTA5.exe").VersionInfo.FileVersion` sonucu
+   `1.0.3889.0` olmalı (oda sahibininkiyle aynı). Farklıysa kullanıcıya söyle: iki tarafın oyun
+   güncellemesi aynı olmalı.
+5. **LSPDFR 0.4.9 kurulu mu?** Oyun klasöründe şunlar olmalı:
+   - `RAGEPluginHook.exe`, dosya sürümü `1.131.1424.17745`
+   - `plugins\LSPD First Response.dll`, dosya sürümü `0.4.9`
+
+   İkisi de varsa 6. adıma geç. Yoksa:
+   - Kullanıcıdan https://www.lcpdfr.com/downloads/gta5mods/g17media/7792-lspd-first-response/ adresinden
+     **LSPDFR 0.4.9 Manual Install** zipini indirmesini iste. Siteye giriş ve indirme kullanıcının işidir;
+     onun yerine şifre girme.
+   - Beklenen dosya: `lspdfr_049_9695_Manual_Install.zip`, 87.754.190 bayt,
+     SHA-256 `05C4116C7D9B7B7E07F92BAF07A690F8583FC8BB19E5EB929CEEF1B761E28EE1`.
+     Karma farklıysa kullanıcıya söyle: sürüm oda sahibininkinden farklı olabilir, o zaman ortak oyun
+     bağlanmaz.
+   - GTA V, RAGE Plugin Hook ve oyun başlatıcısı (Epic/Steam/Rockstar'da oyun) kapalıyken zipin içindekileri
+     **doğrudan oyun klasörüne** aç: zipin kökündeki `RAGEPluginHook.exe`, `plugins\`, `lspdfr\` ve diğerleri
+     oyun klasörünün köküne gelir. Üzerine yazma sorulursa evet.
+   - Açtıktan sonra yukarıdaki iki dosyanın sürümlerini yeniden denetle.
+6. **Radmin VPN.** `C:\Program Files (x86)\Radmin VPN\RvRvpnGui.exe` var mı bak. Yoksa kullanıcıya resmi
+   siteden (https://www.radmin-vpn.com/) kurmasını söyle. Ağa katılmayı kullanıcı yapar; ağ adı ve şifresi
+   oda sahibinden gelir.
+7. **Edge WebView2 var mı?** (Programın modları kendisi indirmesi için.) Şu iki kayıttan birinde `pv` değeri
+   dolu olmalı (boş ya da `0.0.0.0` değil):
+   `HKLM:\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}` ya da
+   `HKCU:\Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}`. İkisi de yoksa
+   kullanıcıya söyle: Microsoft'un resmi sayfasından (https://developer.microsoft.com/microsoft-edge/webview2/)
+   ücretsiz kurulur. Kurulumu kullanıcı yapar. Kurmazsa program modları yine kurar; yalnız dosyaları kullanıcı
+   **Sayfayı aç**'tan kendisi indirir.
+8. **Bitir.** Kullanıcıya hangi adımların tamam olduğunu söyle ve "Senin yapacakların" bölümündeki
+   3-6. adımları hatırlat.
+
+**Yapmaman gerekenler**
+
+- Antivirüsü, Windows Defender'ı, SmartScreen'i ya da güvenlik duvarını kapatma; istisna ya da kural ekleme.
+  Misafir dışarıya bağlanır; kapı açmak gerekmez.
+- LSPDFR'ı resmi site dışından indirme; LSPDFR ya da RAGE Plugin Hook dosyalarını başka yerden kopyalama.
+- Mod kataloğundaki modları ayna sitelerden indirme; indirmeyi ve kurulumu program yapar, düğmeye kullanıcı basar.
+- Kullanıcının yerine lcpdfr.com'a (ya da başka bir siteye) giriş yapma, şifre yazma; programın giriş
+  penceresinde şifreyi kullanıcı kendisi yazar.
+- `LSPT.exe`'yi değiştirme ya da yamamaya çalışma.
+- Oyunun kendi dosyalarını (`x64*.rpf`, `update\` vb.) silme ya da taşıma. Modları program kendisi taşır.
+- `%LOCALAPPDATA%\LSPDFR Ortak\` klasörünü silme; kullanıcının modları orada durabilir.
+
+---
+
+## Sorun çıkarsa
+
+- **"LSPDFR ya da RAGE Plugin Hook sende kurulu değil ya da sürümü farklı (… dosya: …)"**: iletide adı geçen
+  dosyalar oda sahibininkinden farklı ya da sende yok. Program ve oyun kapalıyken LSPDFR 0.4.9 zipini (karması
+  5. adımdakiyle aynı) oyun klasörüne yeniden aç, üzerine yaz; sonra programda yeniden **Bağlan**.
+- **"Bağlanamadı"**: iki taraf da Radmin'de aynı ağda ve çevrimiçi mi, oda sahibinin programında oda açık mı?
+  Bunlar tamamsa oda sahibinin güvenlik duvarı bağlantıyı engelliyordur; o ayarı oda sahibi yapar.
+- Program ne olduğunu kendi penceresinde yazar; ayrıntılı kayıtlar programdaki **Günlükleri aç** düğmesinde.
