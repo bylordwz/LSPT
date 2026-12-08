@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.10.4 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.10.5 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -21,8 +21,11 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
 
+**Yeni (0.10.5):**
+- **Tam LSPT adlandırması:** Programın tüm dosya adları, yerel veri klasörü (`%LOCALAPPDATA%\LSPT\`), proje dizini, uygulama bildirimi (`LSPT.app`) ve dahili bileşenleri `LSPT` olarak birleştirildi.
+
 **Yeni (0.10.4):**
-- **Sadeleştirilmiş Ayarlar & Kilitli Ortak Oyun:** Ayarlar'dan geliştiriciye özel "Güncelleme yayınla" bölümü kaldırıldı (yalnızca güncelleme denetleme ve uygulama kaldı). Geliştirme aşamasındaki ortak oyun (`Oda aç`, `Odaya katıl`) kilitlendi ve `LSPDFROrtak.dll` eklentisi halka açık dağıtımdan çıkarıldı.
+- **Sadeleştirilmiş Ayarlar & Kilitli Ortak Oyun:** Ayarlar'dan geliştiriciye özel "Güncelleme yayınla" bölümü kaldırıldı (yalnızca güncelleme denetleme ve uygulama kaldı). Geliştirme aşamasındaki ortak oyun (`Oda aç`, `Odaya katıl`) kilitlendi ve `LSPT.Eklenti.dll` eklentisi halka açık dağıtımdan çıkarıldı.
 
 **Yeni (0.10.3):**
 - **Dahili otomatik güncelleme (`bylordwz/lspt`):** Program açılışında GitHub Releases üzerinden yeni sürüm olup olmadığını kendiliğinden denetler, yeni sürüm çıktığında SHA-256 ve antivirüs doğrulamasıyla tek tıkla günceller.
@@ -38,7 +41,7 @@ kurduğu modlar sana zaten iner.
 - **Yerel araç klasörü taşıma (kopyalamadan):** **Mod kataloğu → Klasörden araç taşı…** ile bilgisayarındaki add-on araç klasörlerini (FiveM/GTA V `data/*.meta` + `stream/*.yft,*.ytd`) kopyalamadan doğrudan `lml\` altına taşıyıp `.meta` dosyalarını çakışmasız tek pakette birleştirebilirsin; paket **Mod kataloğu → Araçlar** altında görünür ve tek tıkla kaldırılabilir.
 
 **Yeni (0.8.0):**
-- **Yeni ad:** Programın adı artık **Los Santos Polis Teşkilatı (LSPT)** (`LSPT.exe`). Eski `LSPDFR Ortak` verileri, profilleri ve ayarları `%LOCALAPPDATA%\LSPDFR Ortak\` altında aynen korunur.
+- **Yeni ad:** Programın adı artık **Los Santos Polis Teşkilatı (LSPT)** (`LSPT.exe`). Veriler, profiller ve ayarlar `%LOCALAPPDATA%\LSPT\` altında saklanır.
 - **Katalogda doğrudan silme:** Mod kataloğundan bir modu **Kaldır** dediğinde dosyaları artık yedeğe ya da Geri Dönüşüm Kutusu'na atılmadan doğrudan silinir (üzerine yazılan eski kullanıcı dosyaları varsa geri konur).
 - **Ayarlar ve uygulama güncellemeleri:** Sol menüde **Temizlik** altına **Ayarlar** sekmesi eklendi (**Güncelleme**, **Genel**, **Oyun ve Ağ**, **Hakkında**). Geliştirici **Ayarlar → Güncelleme** içinden GitHub Releases'ta yeni sürüm yayınladığında (ya da `surum.json` güncellendiğinde), aynı kaynağı kullanan diğer LSPT kullanıcılarının sol alt sürüm numarasının yanında tıklanabilir güncelleme uyarı rozeti çıkar. Yeni sürüm indirilirken SHA-256 ve antivirüs (Kaspersky / Defender) doğrulamasından geçer.
 
@@ -103,7 +106,7 @@ Modlar **KAPALI**'yken hiçbir şey kurulmaz. İstemezsen kutuyu kaldır.
   sahibine gönder" kutusunu kaldır.
 - FiveM'e girmeden önce programda **Modlar → KAPAT**'a bas (LSPDFR oyun klasöründen çekilir).
   LSPDFR'a dönmek için **AÇ**.
-- Modların `%LOCALAPPDATA%\LSPDFR Ortak\profiller` içinde durabilir; bu klasörü silme.
+- Modların `%LOCALAPPDATA%\LSPT\profiller` içinde durabilir; bu klasörü silme.
 
 ---
 
@@ -113,11 +116,11 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `BA02C0E1FB2DC603058AA8003E0E05113EF85A0DC764AD4F3473804B79DCD39B`
+   `04DDFA12041B6A177E37D1614F83C9E14B091CD40977981FD490858DA7A87556`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
-   `Masaüstü\LSPT\`. Eski bir sürüm (ör. `LSPDFR Ortak.exe`) varsa önce o programı kapat, sonra yenisini
-   kullan; ayarlar ve modlar `%LOCALAPPDATA%\LSPDFR Ortak\` içinde kalır, yeni sürüm onları aynen kullanır. İstersen masaüstüne exe için kısayol oluştur. Başka bir şey kurmak gerekmez
+   `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
+   kullan; ayarlar ve modlar `%LOCALAPPDATA%\LSPT\` içinde kalır, yeni sürüm onları aynen kullanır. İstersen masaüstüne exe için kısayol oluştur. Başka bir şey kurmak gerekmez
    (.NET Framework 4.7.2 Windows 10/11'de hazır gelir).
 3. **GTA V Legacy klasörünü bul.** İçinde `GTA5.exe` olan klasör:
    - Steam: `HKCU\Software\Valve\Steam` → `SteamPath`; diğer kitaplıklar `steamapps\libraryfolders.vdf`
@@ -170,7 +173,7 @@ Yapmaman gerekenler bölümün sonunda.
   penceresinde şifreyi kullanıcı kendisi yazar.
 - `LSPT.exe`'yi değiştirme ya da yamamaya çalışma.
 - Oyunun kendi dosyalarını (`x64*.rpf`, `update\` vb.) silme ya da taşıma. Modları program kendisi taşır.
-- `%LOCALAPPDATA%\LSPDFR Ortak\` klasörünü silme; kullanıcının modları orada durabilir.
+- `%LOCALAPPDATA%\LSPT\` klasörünü silme; kullanıcının modları orada durabilir.
 
 ---
 
