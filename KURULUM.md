@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.10.6 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.10.7 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.10.7):**
+- **GTA V açılmadan LSPDFR başlatma koruması:** **LSPDFR'ı başlat** düğmesine `GTA5.exe` açık değilken basıldığında `RAGEPluginHook.exe` başlatılmaz ve önce GTA V'i açmanı hatırlatan uyarı çıkar (Epic Games'in oyunu "Çalışıyor" sanıp kilitlenmesini önler). GTA V açıldığında düğme etkin kalır ve RAGE Plugin Hook'u doğrudan açık oyuna bağlar.
 
 **Yeni (0.10.6):**
 - **Görev arkadaşı & K9 bölümü:** Mod kataloğuna özel **Görev arkadaşı & K9** sekmesi eklendi. `Ultimate Backup` (ana araçlı/yaya partner ve K9 desteği) yanına `Stop The Ped` ile uyumlu 8 yeni paket eklendi: **Beat Partners** (otonom devriye ortakları), **LSPDFR Partners** (yapay zekâ ortakları), **1803 Police Partner** (hafif görev arkadaşı), **AdvanceK9** (akıllı K9 polis köpeği), **K9 Polis Köpeği Modeli** (Alman Kurdu / Malinois, LML), **K9 Callouts** (`F5` K9 menüsü ve ihbarlar), **Automatic Roadblocks** (doğrudan GitHub'dan inen otomatik barikat ve kapan ekibi) ve **Tactical Response Backup** (telsizle akıllı ekip sevki).
@@ -119,7 +122,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `C58A767F14A3B5E613BEEAA2479D9E31469F6510B3FBF4EE87BDFB87FE049871`
+   `8284EEAFA01A0F69D213568CA69A6337D4DE2BC0B9CC91E553AA9AFAAFCBF990`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
