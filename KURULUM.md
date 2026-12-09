@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.11.1 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.12.0 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,12 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.12.0):**
+- **Doğrulama sonrası anında otomatik indirme:** `lcpdfr.com` insan doğrulaması (CAPTCHA) ekranı çıktığında doğrulamayı tamamladığın anda panel bunu algılar, tıklama geçmişini sıfırlar ve `Download` / `Agree & Download` düğmesine kendisi basıp indirme başlayınca pencereyi gizler.
+- **Mod kataloğunda canlı arama kutusu:** 109 mod arasında ad, açıklama, site, bölüm ya da yapımcıya göre anında süzme (`Mod ara…`).
+- **Yerleşik klavye tuş çakışması denetleyicisi:** **Modlar → Tuş çakışması** düğmesi `ELS.ini` (sanal tuş kodları dahil), `lspdfr\keys.ini`, `RagePluginHook.ini` ve tüm eklenti `.ini` dosyalarını tarayıp üst üste binen tuşları listeler.
+- **Katalog hata düzeltmeleri:** `ScriptHookVDotNet (nightly)` için yeni `ScriptHookVDotNet-Loader.asi` desteği eklendi ve `Regular Callouts` bağlantısı güncel resmi adresine (`43654-regular-callouts`) taşındı.
 
 **Yeni (0.11.1):**
 - **Hepsi ve tüm kategorilerde toplu indirme:** **Mod kataloğu** alt çubuğundaki toplu indirme düğmesi artık seçili sekmeye göre çalışır: **Hepsi** sekmesinde **Tümünü indir ve kur (N)**, kategori sekmelerinde **Bölümün tümünü indir ve kur (N)**, **Önce bunlar** sekmesinde **Önce bunları indir ve kur (N)**.
@@ -136,7 +142,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `6ACF18CCD9629403068FA8030EA870FFA7850EFC7111AF63824A0D8EFBE7BC68`
+   `7061E4855B2F2E91E5107E0B7FD2A9957C31D4EA2115D158BA09EE56D4A6CD9E`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
