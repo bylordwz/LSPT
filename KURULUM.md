@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.11.0 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.11.1 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,10 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.11.1):**
+- **Hepsi ve tüm kategorilerde toplu indirme:** **Mod kataloğu** alt çubuğundaki toplu indirme düğmesi artık seçili sekmeye göre çalışır: **Hepsi** sekmesinde **Tümünü indir ve kur (N)**, kategori sekmelerinde **Bölümün tümünü indir ve kur (N)**, **Önce bunlar** sekmesinde **Önce bunları indir ve kur (N)**.
+- **Çakışma ayıklama ve kaydırılabilir seçim penceresi:** Toplu indirmede eksik bağımlılıklar otomatik öne alınır, çakışan alternatifler (ör. iki farklı Egea/Insignia/Siren paketi) otomatik ayıklanıp bildirilir, tüm modlar kaydırılabilir onay penceresinde önceden seçili gelir ve indirme sırasında `[sıra/toplam]` ilerleme sayacı gösterilir.
 
 **Yeni (0.11.0):**
 - **27 yeni gerçekçilik, ihbar ve Türk modu eklendi:**
@@ -132,7 +136,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `69EC0D05774F451178D4E2B0115C4AB89435DB528D3719BC22A7C0733EE09DC1`
+   `6ACF18CCD9629403068FA8030EA870FFA7850EFC7111AF63824A0D8EFBE7BC68`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

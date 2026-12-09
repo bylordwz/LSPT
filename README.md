@@ -4,14 +4,15 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.11.0**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.11.1**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.11.0.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `69EC0D05774F451178D4E2B0115C4AB89435DB528D3719BC22A7C0733EE09DC1`
+- `LSPT-0.11.1.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `6ACF18CCD9629403068FA8030EA870FFA7850EFC7111AF63824A0D8EFBE7BC68`
 
 ## Öne Çıkanlar
 
+- **Hepsi ve tüm kategorilerde toplu indirme (`v0.11.1`):** **Mod kataloğu** alt çubuğundaki düğme artık seçili sekmeye göre çalışır (**Hepsi** → *Tümünü indir ve kur*, kategori sekmeleri → *Bölümün tümünü indir ve kur*, **Önce bunlar** → *Önce bunları indir ve kur*); eksik bağımlılıkları öne alır, çakışan alternatifleri ayıklar ve kaydırılabilir seçim/onay penceresiyle tek tıkta kurulum başlatır.
 - **27 yeni gerçekçilik, ihbar ve Türk modu (`v0.11.0`):**
   - *Gerçekçilik:* **Prowler Radar**, **Riskier Traffic Stops (RTS)**, **Axon Signal (Bodycam & Dashcam)**, **Realistic Taser**, **Better EMS**, **Immersive Effects**, **Damage Tracker Framework**, **Police Tape**, **Radio Realism FR**, **BetterDispatchAudio** ve **SuperEvents**.
   - *İhbar paketleri:* **UnitedCallouts**, **Regular Callouts**, **Lore Callouts**, **Immersive Callouts**, **Attempted Crime Callouts** ve **Simple Callouts**.
