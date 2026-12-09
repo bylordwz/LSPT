@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.10.7 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.11.0 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,16 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.11.0):**
+- **27 yeni gerçekçilik, ihbar ve Türk modu eklendi:**
+  - *Yüksek gerçekçilik (11 paket):* **Prowler Radar** (Stalker Dual DSR çift şerit polis radarı), **Riskier Traffic Stops (RTS)**, **Axon Signal (Bodycam & Dashcam)**, **Realistic Taser**, **Better EMS**, **Immersive Effects**, **Damage Tracker Framework**, **Police Tape**, **Radio Realism FR**, **BetterDispatchAudio** ve **SuperEvents**.
+  - *Gerçekçi ihbar paketleri (6 paket):* **UnitedCallouts**, **Regular Callouts**, **Lore Callouts**, **Immersive Callouts**, **Attempted Crime Callouts** (doğrudan iner) ve **Simple Callouts** (doğrudan iner).
+  - *Türk modları (10 paket):* **Stop The Ped & CompuLite Türkçe Yama**, **Search Items Reborn Türkçe Lokalizasyon**, **Turkish Emergency Stations** (Türk karakol & istasyonları), **112 Acil Sağlık Pedi (Paramedik)**, **Mercedes-Benz Sprinter 112 Türk Ambulansı**, **Türk İtfaiye Aracı**, **TOMA**, **Ejder Yalçın Zırhlı Araç (PÖH / TEM / Jandarma)**, **Ford Transit 350L Jandarma (ELS)** ve **S-70 Polis Özel Harekât Helikopteri**.
+- **Çakışmasız arşiv tanıma:** Türkçe yama ve acil durum paketlerinin temel modlarla (`Stop The Ped`, `CompuLite`, `Grammar Police`, `Sprinter Çevik Kuvvet`) dosya adı çakışması önlendi.
+
+**Yeni (0.10.8):**
+- **Detaylı günlükleme ve hata kaydı:** Program açılış/kapanış bilgisi, tüm katalog indirme/kurulum/antivirüs mesajları, LSPDFR başlatma uyarıları ve beklenmeyen UI/arka plan hatalarının tam yığın izleri artık otomatik olarak `%LOCALAPPDATA%\LSPT\gunluk\anahtar-YYYY-AA-GG.log` dosyasına yazılır.
 
 **Yeni (0.10.7):**
 - **GTA V açılmadan LSPDFR başlatma koruması:** **LSPDFR'ı başlat** düğmesine `GTA5.exe` açık değilken basıldığında `RAGEPluginHook.exe` başlatılmaz ve önce GTA V'i açmanı hatırlatan uyarı çıkar (Epic Games'in oyunu "Çalışıyor" sanıp kilitlenmesini önler). GTA V açıldığında düğme etkin kalır ve RAGE Plugin Hook'u doğrudan açık oyuna bağlar.
@@ -122,7 +132,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `8284EEAFA01A0F69D213568CA69A6337D4DE2BC0B9CC91E553AA9AFAAFCBF990`
+   `69EC0D05774F451178D4E2B0115C4AB89435DB528D3719BC22A7C0733EE09DC1`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
