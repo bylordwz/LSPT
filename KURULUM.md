@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.0 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.1 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.1):**
+- **LCPDFR Security Check `Download` düğmesi düzeltildi:** Doğrulama (Cloudflare) tamamlandıktan sonra görünen `<button>` / `<input>` tabanlı yalın **`Download`** düğmesi artık algılanıp otomatik tıklanır; düğme hemen etkinleşmezse panel doğrulama durumunu sıfırlamadan hazır olmasını bekleyip basar.
 
 **Yeni (0.13.0):**
 - **PC gücüne göre paralel çoklu indirme (`1–6` eşzamanlı işçi):** Program işlemci çekirdek sayısı ve RAM miktarını ölçerek eşzamanlı indirme işçisi sayısını otomatik seçer (zayıf PC'de `1`, 8 çekirdek + 16 GB RAM'de `3`, 12–24 çekirdek + 16–64 GB RAM sistemlerde `4–6` işçi). İstersen **Ayarlar → Genel → Toplu indirmede eşzamanlı işçi sayısı** altından elle de seçebilirsin.
@@ -150,7 +153,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `9DE37A472A3CD0C831576F812D8643BEFDB34A1AF82053448AA9A563ED871A77`
+   `543647E47F3FBA0B9A45B41CAB3578E400E118033ECF4A17C66A60B6574EAE2D`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
