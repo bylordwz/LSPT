@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.2 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.3 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.3):**
+- **Aynı anda `3` LCPDFR sitesi açabilme:** Toplu indirmede `lcpdfr.com` site tavanı, eşzamanlı sayfa etkileşimi ve doğrulama penceresi sınırı `3`'e çıkarıldı; birden çok doğrulama penceresi açıldığında ekranı kaplamak yerine yan yana dizilir (`1560 px` altı ekranlarda basamaklı).
 
 **Yeni (0.13.2):**
 - **Ses paketleri ve yapısız `plugins\LSPDFR` modları artık kendiliğinden kurulur:** `BetterDispatchAudio` (`NormalPitch\Police Scanner`) benzeri ses paketleri oyunun `lspdfr\audio\scanner\` klasörünü yedekleyerek kurar; **Türkçe sesli komut (Grammar Police)** (`TurkishGrammar.dll` + `Turkish_GrammarPolice`) doğrudan `plugins\LSPDFR\` altına kurulur.
@@ -157,7 +160,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `ECE913176803E1234F7938A69456203F0EF3D02A20D1DE95061E646D20C8C0A7`
+   `1FBAB0A25A1EF0E13F84EA8E6D9A5E2D5A48A6FDC44D023D1C8F94A90FE50144`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

@@ -4,14 +4,15 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.13.2**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.13.3**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.13.2.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `ECE913176803E1234F7938A69456203F0EF3D02A20D1DE95061E646D20C8C0A7`
+- `LSPT-0.13.3.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `1FBAB0A25A1EF0E13F84EA8E6D9A5E2D5A48A6FDC44D023D1C8F94A90FE50144`
 
 ## Öne Çıkanlar
 
+- **Aynı anda `3` LCPDFR sitesi açabilme (`v0.13.3`):** Toplu indirmede `lcpdfr.com` site tavanı, eşzamanlı sayfa etkileşimi ve doğrulama penceresi sınırı `3`'e çıkarıldı; birden çok doğrulama penceresi açıldığında yan yana dizilir (`1560 px` altı ekranlarda basamaklı).
 - **Ses paketleri, `grammar-tr` ve `acilan` klasöründen kurtarma (`v0.13.2`):** `BetterDispatchAudio` (`NormalPitch\Police Scanner`) benzeri ses paketleri stok `lspdfr\audio\scanner\` dosyalarını yedekleyerek kurar; **Türkçe sesli komut (Grammar Police)** (`TurkishGrammar.dll` + `Turkish_GrammarPolice`) doğrudan `plugins\LSPDFR\` altına kurulur. Önceden `katalog\acilan\` içinde kalmış modlar da katalogdan ve kendiliğinden kurulumla alınıp temizlenir.
 - **LCPDFR Security Check `Download` düğmesi düzeltildi (`v0.13.1`):** Doğrulama tamamlandıktan sonra görünen `<button>` / `<input>` tabanlı yalın `Download` düğmesi algılanıp otomatik tıklanır; düğme hemen etkinleşmezse panel doğrulama durumunu sıfırlamadan hazır olmasını bekleyip basar.
 - **PC gücüne göre paralel çoklu indirme (`v0.13.0`):** İşlemci ve RAM gücüne göre `1–6` eşzamanlı işçiyle (ör. 8 çekirdek / 16 GB RAM'de 3 işçi, güçlü PC'lerde 4–6 işçi) aynı anda farklı modları ve siteleri indirir; kurulum aşaması bağımlılık sırasına göre tek güvenli kanalda ilerler. **Ayarlar → Genel** üzerinden elle de seçilebilir.
