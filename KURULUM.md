@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.1 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.2 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,10 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.2):**
+- **Ses paketleri ve yapısız `plugins\LSPDFR` modları artık kendiliğinden kurulur:** `BetterDispatchAudio` (`NormalPitch\Police Scanner`) benzeri ses paketleri oyunun `lspdfr\audio\scanner\` klasörünü yedekleyerek kurar; **Türkçe sesli komut (Grammar Police)** (`TurkishGrammar.dll` + `Turkish_GrammarPolice`) doğrudan `plugins\LSPDFR\` altına kurulur.
+- **`acilan` klasöründen kurtarma ve temizlik:** Önceki sürümlerde açılamayıp `katalog\acilan\<mod>` içine bırakılan modlar artık katalogda **Kur** ve kendiliğinden kurulum tarafından tanınır, kurulunca klasör temizlenir; kurulmamış bir arşivin indirilen kopyası da erken silinmez. Kurulu modların eski `acilan` artıkları kendiliğinden temizlenir ve sürüm güncellenince önceden tanınamayan arşivler yeniden denenir.
 
 **Yeni (0.13.1):**
 - **LCPDFR Security Check `Download` düğmesi düzeltildi:** Doğrulama (Cloudflare) tamamlandıktan sonra görünen `<button>` / `<input>` tabanlı yalın **`Download`** düğmesi artık algılanıp otomatik tıklanır; düğme hemen etkinleşmezse panel doğrulama durumunu sıfırlamadan hazır olmasını bekleyip basar.
@@ -153,7 +157,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `543647E47F3FBA0B9A45B41CAB3578E400E118033ECF4A17C66A60B6574EAE2D`
+   `ECE913176803E1234F7938A69456203F0EF3D02A20D1DE95061E646D20C8C0A7`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
