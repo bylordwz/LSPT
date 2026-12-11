@@ -4,14 +4,15 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.13.0**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.13.1**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.13.0.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `9DE37A472A3CD0C831576F812D8643BEFDB34A1AF82053448AA9A563ED871A77`
+- `LSPT-0.13.1.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `543647E47F3FBA0B9A45B41CAB3578E400E118033ECF4A17C66A60B6574EAE2D`
 
 ## Öne Çıkanlar
 
+- **LCPDFR Security Check `Download` düğmesi düzeltildi (`v0.13.1`):** Doğrulama tamamlandıktan sonra görünen `<button>` / `<input>` tabanlı yalın `Download` düğmesi artık algılanıp otomatik tıklanır; düğme hemen etkinleşmezse panel doğrulama durumunu sıfırlamadan hazır olmasını bekleyip basar.
 - **PC gücüne göre paralel çoklu indirme (`v0.13.0`):** İşlemci ve RAM gücüne göre `1–6` eşzamanlı işçiyle (ör. 8 çekirdek / 16 GB RAM'de 3 işçi, güçlü PC'lerde 4–6 işçi) aynı anda farklı modları ve siteleri indirir; kurulum aşaması bağımlılık sırasına göre tek güvenli kanalda ilerler. **Ayarlar → Genel** üzerinden elle de seçilebilir.
 - **Akıllı tek-örnek ve temiz kapanış (`v0.12.1`):** LSPT açıkken yeniden tıklandığında uyarı verip takılı kalmak yerine mevcut pencereyi öne getirir; penceresiz asılı kalmış eski bir süreç varsa otomatik temizler ve açılır.
 - **Doğrulama sonrası anında otomatik indirme (`v0.12.0`):** `lcpdfr.com` güvenlik kontrolü tamamlandığı anda panel bunu algılar, tıklama geçmişini sıfırlar ve `Download` / `Agree & Download` düğmesine kendisi basıp indirme başlayınca pencereyi gizler.
