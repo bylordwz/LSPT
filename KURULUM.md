@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.12.0 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.0 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,14 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.0):**
+- **PC gücüne göre paralel çoklu indirme (`1–6` eşzamanlı işçi):** Program işlemci çekirdek sayısı ve RAM miktarını ölçerek eşzamanlı indirme işçisi sayısını otomatik seçer (zayıf PC'de `1`, 8 çekirdek + 16 GB RAM'de `3`, 12–24 çekirdek + 16–64 GB RAM sistemlerde `4–6` işçi). İstersen **Ayarlar → Genel → Toplu indirmede eşzamanlı işçi sayısı** altından elle de seçebilirsin.
+- **Akıllı site dağıtımı ve bağımlılık sıralı kurulum:** İşçiler modları farklı sitelere (`GitHub`, `bejoijo`, `lcpdfr`, `gta5-mods`) dengeli dağıtır (`lcpdfr`/`gta5-mods` 429 hız sınırına karşı site başına tavan korunur). İndirmeler paralel yürürken kurulum tek güvenli kanaldan bağımlılık sırasına göre yapılır; her işçinin canlı durumu ayrı satırda ve ilerleme çubuğunda görünür.
+
+**Yeni (0.12.1):**
+- **Akıllı tek-örnek uyandırma ve hayalet süreç koruması:** LSPT zaten açıkken simgesine yeniden bastığında "zaten açık" uyarısıyla takılı kalmak yerine mevcut pencereyi öne getirir/küçültülmüşse büyütür. Eğer eski `LSPT.exe` süreci penceresiz şekilde arka planda asılı kaldıysa otomatik olarak temizler ve programı temizden açar.
+- **Temiz kapanış:** Ana pencere kapandığında tüm zamanlayıcılar, indirme izleyicisi ve tek-örnek kilidi (`Mutex`) eksiksiz bırakılır.
 
 **Yeni (0.12.0):**
 - **Doğrulama sonrası anında otomatik indirme:** `lcpdfr.com` insan doğrulaması (CAPTCHA) ekranı çıktığında doğrulamayı tamamladığın anda panel bunu algılar, tıklama geçmişini sıfırlar ve `Download` / `Agree & Download` düğmesine kendisi basıp indirme başlayınca pencereyi gizler.
@@ -142,7 +150,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `7061E4855B2F2E91E5107E0B7FD2A9957C31D4EA2115D158BA09EE56D4A6CD9E`
+   `9DE37A472A3CD0C831576F812D8643BEFDB34A1AF82053448AA9A563ED871A77`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

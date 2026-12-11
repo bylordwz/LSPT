@@ -1,18 +1,20 @@
 # Los Santos Polis Teşkilatı (LSPT)
 
-GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yüksek gerçekçilik LSPDFR mod kataloğu, görev arkadaşı / K9 paketleri, tuş çakışması denetleyicisi ve dahili otomatik güncelleme aracı.
+GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yüksek gerçekçilik LSPDFR mod kataloğu, görev arkadaşı / K9 paketleri, paralel indirme motoru, tuş çakışması denetleyicisi ve dahili otomatik güncelleme aracı.
 
 ## İndirme
 
-En güncel sürüm (**v0.12.0**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.13.0**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.12.0.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `7061E4855B2F2E91E5107E0B7FD2A9957C31D4EA2115D158BA09EE56D4A6CD9E`
+- `LSPT-0.13.0.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `9DE37A472A3CD0C831576F812D8643BEFDB34A1AF82053448AA9A563ED871A77`
 
 ## Öne Çıkanlar
 
-- **Doğrulama sonrası anında otomatik indirme (`v0.12.0`):** `lcpdfr.com` insan doğrulaması tamamlandığı anda panel bunu algılar, tıklama geçmişini sıfırlar ve `Download` / `Agree & Download` düğmesine kendisi basıp indirme başlayınca pencereyi gizler.
+- **PC gücüne göre paralel çoklu indirme (`v0.13.0`):** İşlemci ve RAM gücüne göre `1–6` eşzamanlı işçiyle (ör. 8 çekirdek / 16 GB RAM'de 3 işçi, güçlü PC'lerde 4–6 işçi) aynı anda farklı modları ve siteleri indirir; kurulum aşaması bağımlılık sırasına göre tek güvenli kanalda ilerler. **Ayarlar → Genel** üzerinden elle de seçilebilir.
+- **Akıllı tek-örnek ve temiz kapanış (`v0.12.1`):** LSPT açıkken yeniden tıklandığında uyarı verip takılı kalmak yerine mevcut pencereyi öne getirir; penceresiz asılı kalmış eski bir süreç varsa otomatik temizler ve açılır.
+- **Doğrulama sonrası anında otomatik indirme (`v0.12.0`):** `lcpdfr.com` güvenlik kontrolü tamamlandığı anda panel bunu algılar, tıklama geçmişini sıfırlar ve `Download` / `Agree & Download` düğmesine kendisi basıp indirme başlayınca pencereyi gizler.
 - **Katalogda canlı arama & yerleşik tuş çakışması denetleyicisi (`v0.12.0`):** 109 mod arasında anlık arama (`Mod ara…`) ve **Modlar → Tuş çakışması** ile `ELS.ini`, `lspdfr\keys.ini`, `RagePluginHook.ini` ve tüm eklenti `.ini` dosyalarındaki çakışan tuşları tek tıkla tarama.
 - **Hepsi ve tüm kategorilerde toplu indirme (`v0.11.1`):** **Mod kataloğu** alt çubuğundaki düğme seçili sekmeye göre çalışır (**Hepsi** → *Tümünü indir ve kur*, kategori sekmeleri → *Bölümün tümünü indir ve kur*, **Önce bunlar** → *Önce bunları indir ve kur*); eksik bağımlılıkları öne alır, çakışan alternatifleri ayıklar ve kaydırılabilir seçim/onay penceresiyle tek tıkta kurulum başlatır.
 - **27 yeni gerçekçilik, ihbar ve Türk modu (`v0.11.0`):**
