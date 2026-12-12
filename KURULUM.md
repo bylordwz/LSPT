@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.4 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.5 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.5):**
+- **`686 Callouts` dahili Türkçe desteği & `Safer Chases` bağlantısı düzeltildi:** `686 Callouts — Türkçe Yama` (`44709`) bağlantısından başka bir texture arşivi (`hwyvf_sign_1.dds`) geldiği ve 686 Callouts'ın kendi içinde `Translations\tr\` Türkçe çeviri barındırdığı doğrulandı; artık ayrı yama indirilmez ve `686 Callouts` kurulduğunda `686CalloutsCustom.ini` içindeki `Language = TURKISH` ayarı otomatik açılır. Ayrıca yanlış dosyaya (`SRU Riot`) giden `Safer Chases` bağlantısı çalışan `gta5-mods.com` (`Eddlm`) sayfasına taşındı ve eski yanlış indirilen arşiv kalıntıları (`c686-tr`, `safer-chases`) açılışta otomatik temizlenir.
 
 **Yeni (0.14.4):**
 - **`lcpdfr.com` bozuk bağlantılar düzeltildi ve ölü sayfa algılama eklendi:** `686 Callouts — Türkçe Yama` (`datafile/44709`), `Safer Chases Redux` (`45233`) ve `Enhanced Weapon Control` bağlantıları güncellendi; siteden kaldırılmış olan `Immersive Dispatch` (`28322`) ve `DeLuca's County Callouts — Türkçe Yama` (`38317`) kaldırıldı. Ayrıca `lcpdfr.com` `2D161/1` veya `404` hatası veren sayfalar artık tarayıcı penceresini bekletmeden temiz hata ile atlar.
