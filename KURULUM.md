@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.7 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.1 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,19 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.1):**
+- **Her seçim ekranında otomatik `[Önerilen]` seçimi ve akıllı sıralama:** Varyant seçimlerinde (`patchday3ng` > `x64e`, `update.rpf` > `update`, `Replace` > `Add-On`, `4K`/`ELS`/`Builds` öncelikli), `.oiv` / çoklu LML paketlerinde, EUP çakışma aktarımında ve aynı araç çakışmalarında en uyumlu boş slota (ör. TOMA/Sprinter için `riot2`, Jandarma için `sheriff`, Sivil için `police4`) otomatik **`[Önerilen]`** etiketi eklenir, ilk sırada gösterilir ve varsayılan olarak seçili gelir. Toplu seçim penceresinde de her mod kartı kendi dağıttığı `[Önerilen]` seçeneğiyle hazır gelir; yeni oyuncuların tek tek tahmin etmesi gerekmez.
+
+**Yeni (0.14.0):**
+- **Tek Toplu Seçim Penceresi (`Toplu mod seçimi`):** Toplu indirme/kurulum sırasında birden fazla mod seçim veya onay gerektiriyorsa (`araç slotu çakışması`, `sürüm seçimi` vb.) her mod için pencere kapanıp yeniden açılmaz; hepsi tek bir pencerede alt alta toplanır. Araç modlarına birbirinden farklı boş slotlar otomatik dağıtılır ve tek **"Seçilenleri kur"** tuşuyla hepsi kesintisiz kurulur.
+- **Eski yanlış arşiv kalıntılarının otomatik temizliği:** Önceki sürümlerdeki bozuk bağlantılardan inmiş `immersive-effects` (*MerrimackNH*) / `immersive-callouts` (*ACTPOL*) artıkları `indirilen\` ve `acilan\` klasörlerinden otomatik silinir.
+
+**Yeni (0.13.9):**
+- **Araç/kıyafet paketlerindeki bonus `visualsettings.dat` (ve oyun veri dosyası) çakışmaları otomatik atlanır:** *Mercedes Sprinter*, *Opel Insignia*, *Škoda Octavia* gibi araç paketleriyle birlikte gelen ek `visualsettings.dat` dosyaları yüzünden artık kurulu olan *Brighter Emergency Lights (MSTB)* (veya `gameconfig` / `kan`) modunun kaldırılması sorulmaz; mevcut özel ışık/veri modu korunup paket içindeki bonus kopya atlanır ve araç kurulumu normal devam eder.
+
+**Yeni (0.13.8):**
+- **Toplu kaldırda kurulum dosyalarını da temizleme:** *Toplu kaldır* penceresinde varsayılan olarak işaretli gelen seçenekle kaldırılan modların (veya artık kurulu mod kalmadıysa birikmiş tüm artıkların) panel tarafından indirilen arşivleri ve geçici açılan/taranan dosyaları (`katalog\indirilen\`, `acilan\`, `tarama\`, `gecici\`) doğrudan silinir; kurulu mod yokken bile bekleyen kurulum dosyaları temizlenebilir.
 
 **Yeni (0.13.7):**
 - **Arşiv sürüm seçimlerinin yanına açıklama ve `[Önerilen]` işareti eklendi:** Birden çok sürüm içeren paketlerde (`Builds`, `Flags`, `update.rpf`, `update`, EUP parçaları vb.) her seçeneğin yanında ne içerdiği (tür, `+hi` yüksek çözünürlük, dosya sayısı, boyut) yazılır ve önerilen seçenek otomatik işaretli gelir.
@@ -177,7 +190,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `06FB05544707A0FB4688E59DE6728A853CF98CBA35B81E2EDDB60319C2130BF3`
+   `DD7AC6332AAE19BF59D066CA4E8FEC5CA25F1686BBDC62FBEDD8AE7CCB322B5F`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

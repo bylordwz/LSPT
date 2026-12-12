@@ -1,0 +1,10 @@
+{
+  "surum": "0.14.1",
+  "dosya": "LSPT.exe",
+  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.1/LSPT.exe",
+  "sha256": "DD7AC6332AAE19BF59D066CA4E8FEC5CA25F1686BBDC62FBEDD8AE7CCB322B5F",
+  "boyut": 1676288,
+  "tarih": "2026-12-12",
+  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.1",
+  "notlar": "Tum secim ekranlarinda otomatik [Onerilen] etiketi, akilli slot/paket siralamasi (patchday3ng > x64e, TOMA/Sprinter -> riot2, EUP aktarma) ve Toplu Mod Secimi varsayilan etiketlemesi eklendi."
+}
