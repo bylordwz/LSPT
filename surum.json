@@ -1,10 +1,8 @@
 {
-  "surum": "0.14.4",
-  "dosya": "LSPT.exe",
-  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.4/LSPT.exe",
-  "sha256": "511721BB5CAEEE3419832675EE8883A3D85FE7208C752590C56FF78F2CF2626E",
-  "boyut": 1721856,
-  "tarih": "2026-12-12",
-  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.4",
-  "notlar": "lcpdfr.com 686 Callouts Turkce Yama (44709) ve Safer Chases Redux (45233) baglantilari duzeltildi, kaldirilan 2D161/1 sayfalari temizlendi ve tarayicida otomatik 2D161/1 / 404 algilama eklendi."
+    "surum":  "0.14.5",
+    "sha256":  "90d10c0d42f5670bb06d8325f302ffed3ad9246e663ba0dd7a450d047fd372a1",
+    "boyut":  1721856,
+    "dosya":  "LSPT.exe",
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.5",
+    "notlar":  "686 Callouts dahili Turkce destegi (otomatik Language = TURKISH), Safer Chases gta5-mods.com baglantisi ve hatali arsiv temizligi."
 }
