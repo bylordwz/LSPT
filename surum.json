@@ -1,10 +1,10 @@
 {
-  "surum": "0.14.3",
+  "surum": "0.14.4",
   "dosya": "LSPT.exe",
-  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.3/LSPT.exe",
-  "sha256": "2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB",
+  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.4/LSPT.exe",
+  "sha256": "511721BB5CAEEE3419832675EE8883A3D85FE7208C752590C56FF78F2CF2626E",
   "boyut": 1721856,
   "tarih": "2026-12-12",
-  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.3",
-  "notlar": "16 arac slotu doluyken otomatik Add-On donusumu (TOMA + Turk Itfaiye birlikte calisir), 25 yeni gercekcilik ve Turk modu (GSW2, Safer Chases, ClearTheWayV, EUP Vest/Serve & Rescue, Jandarma/Bekci Ped, Duster/Accent/Connect, 686 TR Yama), Turk LSPD Paketi sekmesi ve Police Locker EGM/POH/JGK entegrasyonu eklendi."
+  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.4",
+  "notlar": "lcpdfr.com 686 Callouts Turkce Yama (44709) ve Safer Chases Redux (45233) baglantilari duzeltildi, kaldirilan 2D161/1 sayfalari temizlendi ve tarayicida otomatik 2D161/1 / 404 algilama eklendi."
 }
