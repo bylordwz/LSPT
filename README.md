@@ -4,18 +4,18 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.14.3**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.14.4**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.14.3.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB`
+- `LSPT-0.14.4.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `511721BB5CAEEE3419832675EE8883A3D85FE7208C752590C56FF78F2CF2626E`
 
 ## Öne Çıkanlar
 
+- **`lcpdfr.com` URL Düzeltmesi ve Ölü Sayfa Algılama (`v0.14.4`):** `686 Callouts Türkçe Yama` (`datafile/44709`), `Safer Chases Redux` (`45233`) ve `Enhanced Weapon Control` bağlantıları güncellendi; siteden kaldırılmış sayfalar (`2D161/1` / `404`) artık boş pencere açmadan temiz hata ile atlanır.
 - **Sınırsız Türk Aracı (Otomatik LML Add-On Dönüştürme, `v0.14.3`):** 16 polis/acil aracının tamamı doluyken gelen tam araç modelleri ve `TOMA` gibi **Türk İtfaiye Aracı** (`.ytd`) ile `firetruk` slotunda çakışan araçlar eski modu silmeden otomatik olarak **`Add-On` (`stream\` + `vehicles.meta` + `carvariations.meta` + `ELS`)** formatına geçirilir; ikisi de aynı anda çalışır.
-- **"Türk LSPD Paketi" & 25 Yeni Mod (`v0.14.3`):** `GunShot Wound 2 (GSW2)`, `ScriptHookVDotNet Enhanced`, `Realistic Euphoria Reactions`, `Enhanced Weapon Control`, `Safer Chases`, `ClearTheWayV`, `Custom Pullover`, `Restrain The Deceased`, `Keep Calm`, `Immersive Dispatch`, `Policing Redefined` + `External Police Computer` (alternatif yeni nesil set), `EUP Vest & Earpiece`, `EUP Serve & Rescue`, `Jandarma Ped`, `Bekçi Ped`, `Dacia Duster`, `Hyundai Accent Admire`, `Ford Connect`, `686 Callouts Türkçe Yama`, `Yobbin Callouts`, `MCCallouts`, `DeLuca's County Callouts` + Türkçe yaması.
-- **Police Locker & Garage Türk Teşkilatı (`v0.14.3`):** `lspdfr\data\custom\agency_lspt_tr.xml` ve `duty_selection_lspt.xml` otomatik oluşturularak `EGM`, `PÖH` ve `JGK` birimleri ve Add-On Türk araçları karakol menüsüne eklenir.
-- **Koyu tema toplu seçim listeleri (`v0.14.2`) & Her seçimde `[Önerilen]` işareti (`v0.14.1`) & Tek Toplu Seçim Penceresi (`v0.14.0`).**
+- **"Türk LSPD Paketi" & Yeni Gerçekçilik Modları (`v0.14.3`):** `GunShot Wound 2 (GSW2)`, `ScriptHookVDotNet Enhanced`, `Realistic Euphoria Reactions`, `Enhanced Weapon Control`, `Safer Chases Redux`, `ClearTheWayV`, `Custom Pullover`, `Restrain The Deceased`, `Keep Calm`, `Policing Redefined` + `External Police Computer`, `EUP Vest & Earpiece`, `EUP Serve & Rescue`, `Jandarma Ped`, `Bekçi Ped`, `Dacia Duster`, `Hyundai Accent Admire`, `Ford Connect`, `686 Callouts Türkçe Yama`, `Yobbin Callouts`, `MCCallouts`, `DeLuca's County Callouts`.
+- **Police Locker & Garage Türk Teşkilatı (`v0.14.3`) & Koyu Tema Seçim Listeleri (`v0.14.2`) & `[Önerilen]` Etiketi (`v0.14.1`) & Tek Toplu Seçim Penceresi (`v0.14.0`).**
 
 ## Kurulum ve Lisanslar
 

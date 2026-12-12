@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.3 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.4 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.4):**
+- **`lcpdfr.com` bozuk bağlantılar düzeltildi ve ölü sayfa algılama eklendi:** `686 Callouts — Türkçe Yama` (`datafile/44709`), `Safer Chases Redux` (`45233`) ve `Enhanced Weapon Control` bağlantıları güncellendi; siteden kaldırılmış olan `Immersive Dispatch` (`28322`) ve `DeLuca's County Callouts — Türkçe Yama` (`38317`) kaldırıldı. Ayrıca `lcpdfr.com` `2D161/1` veya `404` hatası veren sayfalar artık tarayıcı penceresini bekletmeden temiz hata ile atlar.
 
 **Yeni (0.14.3):**
 - **Otomatik Add-On Araç Dönüştürme (Sınırsız Türk Aracı + `TOMA` / `Türk İtfaiye Aracı` Çakışma Çözümü):** 16 acil/polis araç slotunun tamamı doluyken gelen tam araç modelleri (`Dacia Duster`, `Ford Connect` vb.) otomatik olarak Add-On ek araca (`stream\` + `vehicles.meta` + `carvariations.meta`) dönüştürülür (`[Önerilen]`). Üstelik **Türk İtfaiye Aracı** gibi yalnızca doku (`.ytd`) içeren bir mod, `firetruk` slotundaki **TOMA** ile çakışırsa eski `TOMA` silinmeden otomatik olarak **`toma` Add-On** aracına taşınır; **TOMA + Türk İtfaiye Aracı** birlikte çalışır.
@@ -198,7 +201,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB`
+   `511721BB5CAEEE3419832675EE8883A3D85FE7208C752590C56FF78F2CF2626E`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
