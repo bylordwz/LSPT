@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.6 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.7 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.7):**
+- **Çakışan Türk Polis Pedlerini silmeden farklı polis birimine aktarma (`s_m_y_cop_01` → `s_m_y_ranger_01`, `s_m_m_fibsec_01`, `s_m_m_ciasec_01` vb.):** *Yeni Türk Polisleri (TEM / Narkotik / Asayiş)* ve *Polis Asayiş Şube* gibi aynı `s_m_y_cop_01` karakterini kullanan Türk polis pedlerinden biri kurulu iken diğerini kurduğunuzda artık "eski ped kaldırılsın mı?" diye sormaz; ikincisi boş bir polis/birim karakterine otomatik aktarılır (toplu indirmede **Toplu mod seçimi** içinde farklı boş birimler dağıtılır) ve `lspdfr\data\custom\agency_lspt_tr.xml` her iki pedi birlikte oyuna bağlar.
 
 **Yeni (0.14.6):**
 - **`ScriptHookVDotNet (nightly)` → `ScriptHookVDotNet Enhanced` otomatik yükseltmesi ve `GunShot Wound 2 (GSW2)` kilidinin açılması:** Oyun klasöründe zaten `ScriptHookVDotNet (nightly)` kuruluysa bile **Türk LSPD Paketi** / **Hepsi** toplu indirmelerinde artık `ScriptHookVDotNet Enhanced` ve `GunShot Wound 2 (GSW2)` çakışma listesinde atlanmaz; `ScriptHookVDotNet Enhanced` kurulumda eski nightly sürümünü (`ScriptHookVDotNet-Loader.asi` dahil) kendiliğinden temizleyip yükseltir ve `GSW2` sorunsuz kurulur.

@@ -1,8 +1,8 @@
 {
-    "surum":  "0.14.6",
-    "sha256":  "fb998b5c13c0eb4308924d66e6c284836b9f73fea90ea9af45d1b7e8ab3db703",
-    "boyut":  1723392,
+    "surum":  "0.14.7",
+    "sha256":  "db37add2f45996f708ee1d2ac6581094dd7129146b163ddd4c45098afc46224d",
+    "boyut":  1733632,
     "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.6",
-    "notlar":  "ScriptHookVDotNet (nightly) -\u003e ScriptHookVDotNet Enhanced otomatik yukseltmesi ve GunShot Wound 2 (GSW2) cakisma kilidinin acilmasi."
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.7",
+    "notlar":  "Cakisan Turk polis pedlerini silmeden farkli polis birimine aktarma (s_m_y_ranger_01 vb.) ve agency_lspt_tr.xml baglantisi."
 }
