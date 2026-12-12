@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.4 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.5 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,10 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.5):**
+- **EUP çok parçalı kıyafet kurulumu (`install.txt` hedef ped ayrımı):** PÖH, Jandarma, TSK gibi EUP paketlerindeki her kıyafet parçası kendi `install.txt` dosyasında belirtilen EUP ped klasörüne (`mp_m_freemode_01_...` / `mp_f_freemode_01_...`) ve `_diff_` ped dokusu yoluna yönlendirilir; böylece kask, pantolon, tişört, gömlek ve farklı hedefli yelekler birbirini ezmeden **hepsi aynı anda** kurulur.
+- **Kısmi varyant seçimi ve `wardrobe.ini` birleştirme:** Arşivde yalnız belirli iki parça bire bir aynı hedef dosyada çakışıyorsa yalnızca çakışanlar sorulur, çakışmayan diğer tüm parçalar kurulmaya devam eder. Paketlerdeki `wardrobe.ini` hazır EUP menü kombinleri de varsa oyunun `plugins\EUP\wardrobe.ini` dosyasına eklenir.
 
 **Yeni (0.13.4):**
 - **Çakışan modlu araçları farklı boş araca aktarma:** İki LML araç modu oyundaki aynı aracı (ör. `police3`) değiştiriyorsa önceki modu silmek yerine kurulu olmayan boş polis/acil araçlarına (`police`, `police2`, `police4`, `fbi`, `fbi2`, `sheriff`, `sheriff2`, `pranger`, `policeold1/2`, `policet`, `riot`) model/doku (`.yft`/`.ytd`/`_hi`/`+hi`) ve `ELS` ayarlarıyla birlikte aktarma seçeneği sunulur.
@@ -164,7 +168,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `3DEC0A49BD29A4D80E7A4941DCD1D72D29C601FB33DF37714245FB97EAF2255C`
+   `CD1AD941FD2B6D95E91098D87C90CE7A26B1A7EFF601470623129618FDD4BF3C`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
