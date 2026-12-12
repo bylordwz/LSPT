@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.5 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.6 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,11 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.6):**
+- **EUP kıyafet çakışmalarında eski modu silmeden başka slot/dokuya aktarma:** PÖH, JÖH, TSK gibi EUP paketleri aynı dosyaya (`jbib_diff_000_a_uni.ytd`, `lowr_diff_000_a_whi.ytd`, `task_diff_002_a_uni.ytd` vb.) denk geldiğinde önceki modu silmek yerine boş sonraki doku harfine (`_b_`, `_c_`, `_d_`…) ya da `.ydd`+`.ytd` birlikte EUP'taki boş kıyafet slotuna aktarılır; `plugins\EUP\wardrobe.ini` doku numaraları güncellenir ve `lspdfr\data\custom\outfits_lspt_<mod>.xml` üretilir.
+- **Paralel indirme gücü ve site tavanı `5–8`'e çıkarıldı:** Güçlü bilgisayarlarda (ör. 8 çekirdek / 16 GB RAM'de `5`, daha güçlü sistemlerde `6–8`) eşzamanlı indirme, `lcpdfr.com` site sınırı ve doğrulama penceresi yerleşimi `8` eşzamanlı işçiye kadar desteklenir (`Ayarlar → Genel` üzerinden `1–8` seçilebilir).
+- **Katalog URL'leri düzeltildi:** `112 Acil Sağlık Pedi` (`turkish-paramedic-ped`), `Turkish Emergency Stations` (`44256`), `Immersive Effects` (`39799`) ve `Immersive Callouts` (`44168`) canlı çalışan adreslerine güncellendi.
 
 **Yeni (0.13.5):**
 - **EUP çok parçalı kıyafet kurulumu (`install.txt` hedef ped ayrımı):** PÖH, Jandarma, TSK gibi EUP paketlerindeki her kıyafet parçası kendi `install.txt` dosyasında belirtilen EUP ped klasörüne (`mp_m_freemode_01_...` / `mp_f_freemode_01_...`) ve `_diff_` ped dokusu yoluna yönlendirilir; böylece kask, pantolon, tişört, gömlek ve farklı hedefli yelekler birbirini ezmeden **hepsi aynı anda** kurulur.
@@ -168,7 +173,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `CD1AD941FD2B6D95E91098D87C90CE7A26B1A7EFF601470623129618FDD4BF3C`
+   `EAE46B54454CEE3F8F802B79E52D74FFBF543AC5A9EC8C4EA0DD7C1C43621635`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
