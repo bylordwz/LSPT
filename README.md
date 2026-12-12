@@ -4,14 +4,16 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.13.4**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.13.5**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.13.4.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `3DEC0A49BD29A4D80E7A4941DCD1D72D29C601FB33DF37714245FB97EAF2255C`
+- `LSPT-0.13.5.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `CD1AD941FD2B6D95E91098D87C90CE7A26B1A7EFF601470623129618FDD4BF3C`
 
 ## Öne Çıkanlar
 
+- **EUP çok parçalı kıyafet kurulumu (`v0.13.5`):** PÖH, Jandarma, TSK gibi EUP paketlerindeki her kıyafet parçası kendi `install.txt` dosyasında belirtilen EUP ped klasörüne (`mp_m_freemode_01_...` / `mp_f_freemode_01_...`) ve `_diff_` ped dokusu yoluna yönlendirilir; böylece kask, pantolon, tişört, gömlek ve farklı hedefli yelekler birbirini ezmeden **hepsi aynı anda** kurulur.
+- **Kısmi varyant seçimi ve `wardrobe.ini` birleştirme (`v0.13.5`):** Arşivde yalnız belirli iki parça bire bir aynı hedef dosyada çakışıyorsa yalnızca çakışanlar sorulur, çakışmayan diğer tüm parçalar kurulmaya devam eder. Paketlerdeki hazır `wardrobe.ini` kombinleri de oyunun `plugins\EUP\wardrobe.ini` dosyasına eklenir.
 - **Çakışan modlu araçları boş araca aktarma (`v0.13.4`):** İki LML araç modu oyundaki aynı aracı (ör. `police3`) değiştiriyorsa öncekini silmek yerine kurulu olmayan boş polis/acil araçlarına (`police`, `police2`, `police4`, `fbi`, `fbi2`, `sheriff`, `sheriff2`, `pranger`, `policeold1/2`, `policet`, `riot`) model/doku ve `ELS` ayarlarıyla aktarma seçeneği sunulur.
 - **`gta5-mods.com` kategori/alt alan adı yönlendirmesi düzeltildi (`v0.13.4`):** Sitede kategorisi `/paintjobs/.../download/...` veya `/player/.../download/...` olarak değişmiş 13 modun `Download` düğmesi (`tr.gta5-mods.com` dahil) artık algılanıp otomatik tıklanır.
 - **Aynı anda `3` LCPDFR sitesi açabilme (`v0.13.3`):** Toplu indirmede `lcpdfr.com` site tavanı, eşzamanlı sayfa etkileşimi ve doğrulama penceresi sınırı `3`'e çıkarıldı; birden çok doğrulama penceresi açıldığında yan yana dizilir (`1560 px` altı ekranlarda basamaklı).
