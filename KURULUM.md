@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.1 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.2 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.2):**
+- **Toplu seçim penceresi koyu tema açılır listesi:** Seçim kutularındaki açık renk açılır menü arka planı nedeniyle beyaz yazıların okunmama sorunu düzeltildi; açılır listeler koyu tema (`#151B23` arka plan, yüksek kontrastlı açık yazı ve mavi seçili vurgusu) ile yenilendi.
 
 **Yeni (0.14.1):**
 - **Her seçim ekranında otomatik `[Önerilen]` seçimi ve akıllı sıralama:** Varyant seçimlerinde (`patchday3ng` > `x64e`, `update.rpf` > `update`, `Replace` > `Add-On`, `4K`/`ELS`/`Builds` öncelikli), `.oiv` / çoklu LML paketlerinde, EUP çakışma aktarımında ve aynı araç çakışmalarında en uyumlu boş slota (ör. TOMA/Sprinter için `riot2`, Jandarma için `sheriff`, Sivil için `police4`) otomatik **`[Önerilen]`** etiketi eklenir, ilk sırada gösterilir ve varsayılan olarak seçili gelir. Toplu seçim penceresinde de her mod kartı kendi dağıttığı `[Önerilen]` seçeneğiyle hazır gelir; yeni oyuncuların tek tek tahmin etmesi gerekmez.
@@ -190,7 +193,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `DD7AC6332AAE19BF59D066CA4E8FEC5CA25F1686BBDC62FBEDD8AE7CCB322B5F`
+   `44BFA276F488E66B9B394FD3C2766A8E5E4F0209019A25061880D5A238D4306D`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
