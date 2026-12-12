@@ -1,10 +1,10 @@
 {
-  "surum": "0.14.2",
+  "surum": "0.14.3",
   "dosya": "LSPT.exe",
-  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.2/LSPT.exe",
-  "sha256": "44BFA276F488E66B9B394FD3C2766A8E5E4F0209019A25061880D5A238D4306D",
-  "boyut": 1678336,
+  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.3/LSPT.exe",
+  "sha256": "2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB",
+  "boyut": 1721856,
   "tarih": "2026-12-12",
-  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.2",
-  "notlar": "Toplu mod secim penceresindeki acilir listeler koyu temaya cevrildi ve yazi okunurlugu duzeltildi."
+  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.3",
+  "notlar": "16 arac slotu doluyken otomatik Add-On donusumu (TOMA + Turk Itfaiye birlikte calisir), 25 yeni gercekcilik ve Turk modu (GSW2, Safer Chases, ClearTheWayV, EUP Vest/Serve & Rescue, Jandarma/Bekci Ped, Duster/Accent/Connect, 686 TR Yama), Turk LSPD Paketi sekmesi ve Police Locker EGM/POH/JGK entegrasyonu eklendi."
 }
