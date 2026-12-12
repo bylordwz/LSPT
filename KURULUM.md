@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.2 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.3 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,11 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.3):**
+- **Otomatik Add-On Araç Dönüştürme (Sınırsız Türk Aracı + `TOMA` / `Türk İtfaiye Aracı` Çakışma Çözümü):** 16 acil/polis araç slotunun tamamı doluyken gelen tam araç modelleri (`Dacia Duster`, `Ford Connect` vb.) otomatik olarak Add-On ek araca (`stream\` + `vehicles.meta` + `carvariations.meta`) dönüştürülür (`[Önerilen]`). Üstelik **Türk İtfaiye Aracı** gibi yalnızca doku (`.ytd`) içeren bir mod, `firetruk` slotundaki **TOMA** ile çakışırsa eski `TOMA` silinmeden otomatik olarak **`toma` Add-On** aracına taşınır; **TOMA + Türk İtfaiye Aracı** birlikte çalışır.
+- **"Türk LSPD Paketi" Filtresi ve 25 Yeni Gerçekçilik / Türk Modu:** Katalogda **"Türk LSPD Paketi"** sekmesi eklendi (`GunShot Wound 2 v1.0.3` + `ScriptHookVDotNet Enhanced`, `Realistic Euphoria Reactions`, `Enhanced Weapon Control`, `Safer Chases`, `ClearTheWayV`, `Custom Pullover`, `Restrain The Deceased`, `Keep Calm`, `Immersive Dispatch`, `Policing Redefined` + `External Police Computer` alternatifi, `EUP Vest & Earpiece`, `EUP Serve & Rescue`, `Jandarma Ped`, `Bekçi Ped`, `Dacia Duster`, `Hyundai Accent Admire`, `Ford Connect`, `686 Callouts Türkçe Yama`, `Yobbin Callouts`, `MCCallouts`, `DeLuca's County Callouts` + Türkçe yaması).
+- **Police Locker & Garage Türk Teşkilatı Entegrasyonu:** Kurulu Türk EUP/Ped/Araç (Add-On dahil) modlarından otomatik `lspdfr\data\custom\agency_lspt_tr.xml` ve `duty_selection_lspt.xml` (`Emniyet Genel Müdürlüğü (EGM)`, `Polis Özel Harekât (PÖH)`, `Jandarma Genel Komutanlığı (JGK)`) üretilir.
 
 **Yeni (0.14.2):**
 - **Toplu seçim penceresi koyu tema açılır listesi:** Seçim kutularındaki açık renk açılır menü arka planı nedeniyle beyaz yazıların okunmama sorunu düzeltildi; açılır listeler koyu tema (`#151B23` arka plan, yüksek kontrastlı açık yazı ve mavi seçili vurgusu) ile yenilendi.
@@ -193,7 +198,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `44BFA276F488E66B9B394FD3C2766A8E5E4F0209019A25061880D5A238D4306D`
+   `2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

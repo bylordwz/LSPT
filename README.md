@@ -1,23 +1,21 @@
 # Los Santos Polis Teşkilatı (LSPT)
 
-GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yüksek gerçekçilik LSPDFR mod kataloğu, görev arkadaşı / K9 paketleri, paralel indirme motoru, tuş çakışması denetleyicisi ve dahili otomatik güncelleme aracı.
+GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yüksek gerçekçilik LSPDFR mod kataloğu, görev arkadaşı / K9 paketleri, otomatik Add-On araç dönüştürme, paralel indirme motoru, tuş çakışması denetleyicisi ve dahili otomatik güncelleme aracı.
 
 ## İndirme
 
-En güncel sürüm (**v0.14.2**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.14.3**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.14.2.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `44BFA276F488E66B9B394FD3C2766A8E5E4F0209019A25061880D5A238D4306D`
+- `LSPT-0.14.3.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `2A677B5E85B3E3B6653935D8316911F0EFB969C2FF84FB0E9E9D968F58B00EFB`
 
 ## Öne Çıkanlar
 
-- **Koyu tema toplu seçim listeleri (`v0.14.2`):** Toplu mod seçimi penceresindeki açılır menüler koyu tema ile uyumlu hâle getirilerek açık zemin üstünde okunmayan yazı sorunu giderildi.
-- **Her seçimde otomatik `[Önerilen]` seçimi ve akıllı sıralama (`v0.14.1`):** Varyant seçimlerinde (`patchday3ng` > `x64e`, `update.rpf` > `update`, `Replace` > `Add-On`, `4K`/`ELS`/`Builds` öncelikli), `.oiv` / çoklu LML paketlerinde, EUP aktarımında ve aynı araç çakışmalarında en uyumlu boş slota (ör. TOMA/Sprinter için `riot2`, Jandarma için `sheriff`, Sivil için `police4`) otomatik **`[Önerilen]`** etiketi eklenir, ilk sırada gösterilir ve varsayılan olarak seçili gelir.
-- **Tek Toplu Seçim Penceresi (`v0.14.0`):** Toplu indirme/kurulum sırasında birden fazla mod seçim veya onay gerektiriyorsa (`araç slotu çakışması`, `sürüm seçimi` vb.) her mod için pencere kapanıp yeniden açılmaz; hepsi tek bir pencerede alt alta toplanır. Araç modlarına birbirinden farklı boş slotlar otomatik dağıtılır ve tek **"Seçilenleri kur"** tuşuyla hepsi kesintisiz kurulur.
-- **Eski yanlış arşiv kalıntılarının otomatik temizliği (`v0.14.0`):** Önceki sürümlerdeki bozuk bağlantılardan inmiş `immersive-effects` (*MerrimackNH*) / `immersive-callouts` (*ACTPOL*) artıkları `indirilen\` ve `acilan\` klasörlerinden otomatik silinir.
-- **Araç/kıyafet paketlerindeki bonus `visualsettings.dat` çakışmaları otomatik atlanır (`v0.13.9`):** *Mercedes Sprinter*, *Opel Insignia*, *Škoda Octavia* gibi araç paketleriyle gelen ek `visualsettings.dat` dosyaları yüzünden artık kurulu olan *Brighter Emergency Lights (MSTB)* (veya `gameconfig` / `kan`) modunun kaldırılması sorulmaz; mevcut özel ışık/veri modu korunup ek kopya atlanır.
-- **Toplu kaldırda kurulum dosyalarını da temizleme (`v0.13.8`) & `[Önerilen]` arşiv açıklamaları (`v0.13.7`) & EUP ayrı slot/doku aktarma (`v0.13.6`).**
+- **Sınırsız Türk Aracı (Otomatik LML Add-On Dönüştürme, `v0.14.3`):** 16 polis/acil aracının tamamı doluyken gelen tam araç modelleri ve `TOMA` gibi **Türk İtfaiye Aracı** (`.ytd`) ile `firetruk` slotunda çakışan araçlar eski modu silmeden otomatik olarak **`Add-On` (`stream\` + `vehicles.meta` + `carvariations.meta` + `ELS`)** formatına geçirilir; ikisi de aynı anda çalışır.
+- **"Türk LSPD Paketi" & 25 Yeni Mod (`v0.14.3`):** `GunShot Wound 2 (GSW2)`, `ScriptHookVDotNet Enhanced`, `Realistic Euphoria Reactions`, `Enhanced Weapon Control`, `Safer Chases`, `ClearTheWayV`, `Custom Pullover`, `Restrain The Deceased`, `Keep Calm`, `Immersive Dispatch`, `Policing Redefined` + `External Police Computer` (alternatif yeni nesil set), `EUP Vest & Earpiece`, `EUP Serve & Rescue`, `Jandarma Ped`, `Bekçi Ped`, `Dacia Duster`, `Hyundai Accent Admire`, `Ford Connect`, `686 Callouts Türkçe Yama`, `Yobbin Callouts`, `MCCallouts`, `DeLuca's County Callouts` + Türkçe yaması.
+- **Police Locker & Garage Türk Teşkilatı (`v0.14.3`):** `lspdfr\data\custom\agency_lspt_tr.xml` ve `duty_selection_lspt.xml` otomatik oluşturularak `EGM`, `PÖH` ve `JGK` birimleri ve Add-On Türk araçları karakol menüsüne eklenir.
+- **Koyu tema toplu seçim listeleri (`v0.14.2`) & Her seçimde `[Önerilen]` işareti (`v0.14.1`) & Tek Toplu Seçim Penceresi (`v0.14.0`).**
 
 ## Kurulum ve Lisanslar
 
