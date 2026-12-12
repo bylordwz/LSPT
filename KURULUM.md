@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.3 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.4 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,10 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.4):**
+- **Çakışan modlu araçları farklı boş araca aktarma:** İki LML araç modu oyundaki aynı aracı (ör. `police3`) değiştiriyorsa önceki modu silmek yerine kurulu olmayan boş polis/acil araçlarına (`police`, `police2`, `police4`, `fbi`, `fbi2`, `sheriff`, `sheriff2`, `pranger`, `policeold1/2`, `policet`, `riot`) model/doku (`.yft`/`.ytd`/`_hi`/`+hi`) ve `ELS` ayarlarıyla birlikte aktarma seçeneği sunulur.
+- **`gta5-mods.com` kategori/alt alan adı yönlendirmesi düzeltildi:** Katalogda `/vehicles/...` ya da `/misc/...` görünen ama sitede `/paintjobs/.../download/...` veya `/player/.../download/...` bağlantısına (ve `tr.gta5-mods.com` alt alan adına) dönen 13 modun `Download` düğmesi artık algılanıp otomatik tıklanır.
 
 **Yeni (0.13.3):**
 - **Aynı anda `3` LCPDFR sitesi açabilme:** Toplu indirmede `lcpdfr.com` site tavanı, eşzamanlı sayfa etkileşimi ve doğrulama penceresi sınırı `3`'e çıkarıldı; birden çok doğrulama penceresi açıldığında ekranı kaplamak yerine yan yana dizilir (`1560 px` altı ekranlarda basamaklı).
@@ -160,7 +164,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `1FBAB0A25A1EF0E13F84EA8E6D9A5E2D5A48A6FDC44D023D1C8F94A90FE50144`
+   `3DEC0A49BD29A4D80E7A4941DCD1D72D29C601FB33DF37714245FB97EAF2255C`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini

@@ -4,14 +4,16 @@ GTA V için tek tuşla mod açma/kapama, Türk polis/112/itfaiye/zırhlı ve yü
 
 ## İndirme
 
-En güncel sürüm (**v0.13.3**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
+En güncel sürüm (**v0.13.4**): [Releases](https://github.com/bylordwz/LSPT/releases/latest)
 
 - `LSPT.exe` — tek dosya, kurulum gerektirmez (Windows 10/11, .NET Framework 4.7.2 hazır gelir).
-- `LSPT-0.13.3.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
-- **SHA-256 (`LSPT.exe`):** `1FBAB0A25A1EF0E13F84EA8E6D9A5E2D5A48A6FDC44D023D1C8F94A90FE50144`
+- `LSPT-0.13.4.zip` — `LSPT.exe`, `KURULUM.md` ve `LISANSLAR.txt` birlikte paketlenmiş sürüm.
+- **SHA-256 (`LSPT.exe`):** `3DEC0A49BD29A4D80E7A4941DCD1D72D29C601FB33DF37714245FB97EAF2255C`
 
 ## Öne Çıkanlar
 
+- **Çakışan modlu araçları boş araca aktarma (`v0.13.4`):** İki LML araç modu oyundaki aynı aracı (ör. `police3`) değiştiriyorsa öncekini silmek yerine kurulu olmayan boş polis/acil araçlarına (`police`, `police2`, `police4`, `fbi`, `fbi2`, `sheriff`, `sheriff2`, `pranger`, `policeold1/2`, `policet`, `riot`) model/doku ve `ELS` ayarlarıyla aktarma seçeneği sunulur.
+- **`gta5-mods.com` kategori/alt alan adı yönlendirmesi düzeltildi (`v0.13.4`):** Sitede kategorisi `/paintjobs/.../download/...` veya `/player/.../download/...` olarak değişmiş 13 modun `Download` düğmesi (`tr.gta5-mods.com` dahil) artık algılanıp otomatik tıklanır.
 - **Aynı anda `3` LCPDFR sitesi açabilme (`v0.13.3`):** Toplu indirmede `lcpdfr.com` site tavanı, eşzamanlı sayfa etkileşimi ve doğrulama penceresi sınırı `3`'e çıkarıldı; birden çok doğrulama penceresi açıldığında yan yana dizilir (`1560 px` altı ekranlarda basamaklı).
 - **Ses paketleri, `grammar-tr` ve `acilan` klasöründen kurtarma (`v0.13.2`):** `BetterDispatchAudio` (`NormalPitch\Police Scanner`) benzeri ses paketleri stok `lspdfr\audio\scanner\` dosyalarını yedekleyerek kurar; **Türkçe sesli komut (Grammar Police)** (`TurkishGrammar.dll` + `Turkish_GrammarPolice`) doğrudan `plugins\LSPDFR\` altına kurulur. Önceden `katalog\acilan\` içinde kalmış modlar da katalogdan ve kendiliğinden kurulumla alınıp temizlenir.
 - **LCPDFR Security Check `Download` düğmesi düzeltildi (`v0.13.1`):** Doğrulama tamamlandıktan sonra görünen `<button>` / `<input>` tabanlı yalın `Download` düğmesi algılanıp otomatik tıklanır; düğme hemen etkinleşmezse panel doğrulama durumunu sıfırlamadan hazır olmasını bekleyip basar.
