@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.5 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.6 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,9 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.6):**
+- **`ScriptHookVDotNet (nightly)` → `ScriptHookVDotNet Enhanced` otomatik yükseltmesi ve `GunShot Wound 2 (GSW2)` kilidinin açılması:** Oyun klasöründe zaten `ScriptHookVDotNet (nightly)` kuruluysa bile **Türk LSPD Paketi** / **Hepsi** toplu indirmelerinde artık `ScriptHookVDotNet Enhanced` ve `GunShot Wound 2 (GSW2)` çakışma listesinde atlanmaz; `ScriptHookVDotNet Enhanced` kurulumda eski nightly sürümünü (`ScriptHookVDotNet-Loader.asi` dahil) kendiliğinden temizleyip yükseltir ve `GSW2` sorunsuz kurulur.
 
 **Yeni (0.14.5):**
 - **`686 Callouts` dahili Türkçe desteği & `Safer Chases` bağlantısı düzeltildi:** `686 Callouts — Türkçe Yama` (`44709`) bağlantısından başka bir texture arşivi (`hwyvf_sign_1.dds`) geldiği ve 686 Callouts'ın kendi içinde `Translations\tr\` Türkçe çeviri barındırdığı doğrulandı; artık ayrı yama indirilmez ve `686 Callouts` kurulduğunda `686CalloutsCustom.ini` içindeki `Language = TURKISH` ayarı otomatik açılır. Ayrıca yanlış dosyaya (`SRU Riot`) giden `Safer Chases` bağlantısı çalışan `gta5-mods.com` (`Eddlm`) sayfasına taşındı ve eski yanlış indirilen arşiv kalıntıları (`c686-tr`, `safer-chases`) açılışta otomatik temizlenir.

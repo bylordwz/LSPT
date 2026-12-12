@@ -1,8 +1,8 @@
 {
-    "surum":  "0.14.5",
-    "sha256":  "90d10c0d42f5670bb06d8325f302ffed3ad9246e663ba0dd7a450d047fd372a1",
-    "boyut":  1721856,
+    "surum":  "0.14.6",
+    "sha256":  "fb998b5c13c0eb4308924d66e6c284836b9f73fea90ea9af45d1b7e8ab3db703",
+    "boyut":  1723392,
     "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.5",
-    "notlar":  "686 Callouts dahili Turkce destegi (otomatik Language = TURKISH), Safer Chases gta5-mods.com baglantisi ve hatali arsiv temizligi."
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.6",
+    "notlar":  "ScriptHookVDotNet (nightly) -\u003e ScriptHookVDotNet Enhanced otomatik yukseltmesi ve GunShot Wound 2 (GSW2) cakisma kilidinin acilmasi."
 }
