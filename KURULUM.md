@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.13.6 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.13.7 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,10 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.13.7):**
+- **Arşiv sürüm seçimlerinin yanına açıklama ve `[Önerilen]` işareti eklendi:** Birden çok sürüm içeren paketlerde (`Builds`, `Flags`, `update.rpf`, `update`, EUP parçaları vb.) her seçeneğin yanında ne içerdiği (tür, `+hi` yüksek çözünürlük, dosya sayısı, boyut) yazılır ve önerilen seçenek otomatik işaretli gelir.
+- **Tek alt klasörde iç çakışma varsa kardeş klasörler korunur:** Örneğin *Turkish Emergency Stations* paketinde `Builds` kendi içinde (`update` / `update.rpf`) çakışırken `Flags` bayrak klasörü atılmayıp ikisi birlikte kurulur.
 
 **Yeni (0.13.6):**
 - **EUP kıyafet çakışmalarında eski modu silmeden başka slot/dokuya aktarma:** PÖH, JÖH, TSK gibi EUP paketleri aynı dosyaya (`jbib_diff_000_a_uni.ytd`, `lowr_diff_000_a_whi.ytd`, `task_diff_002_a_uni.ytd` vb.) denk geldiğinde önceki modu silmek yerine boş sonraki doku harfine (`_b_`, `_c_`, `_d_`…) ya da `.ydd`+`.ytd` birlikte EUP'taki boş kıyafet slotuna aktarılır; `plugins\EUP\wardrobe.ini` doku numaraları güncellenir ve `lspdfr\data\custom\outfits_lspt_<mod>.xml` üretilir.
@@ -173,7 +177,7 @@ Kullanıcının bilgisayarında aşağıdakileri sırayla yap ve her adımın so
 Yapmaman gerekenler bölümün sonunda.
 
 1. **Exe'yi doğrula.** `Get-FileHash ".\LSPT.exe" -Algorithm SHA256` sonucu şu olmalı:
-   `EAE46B54454CEE3F8F802B79E52D74FFBF543AC5A9EC8C4EA0DD7C1C43621635`
+   `06FB05544707A0FB4688E59DE6728A853CF98CBA35B81E2EDDB60319C2130BF3`
    Farklıysa dur ve kullanıcıya söyle (dosya bozulmuş ya da değiştirilmiş olabilir).
 2. **Klasörü yerine koy.** Bu klasörü (exe + KURULUM.md + LISANSLAR.txt) kullanıcının istediği yere kopyala; varsayılan
    `Masaüstü\LSPT\`. Eski bir sürüm varsa önce o programı kapat, sonra yenisini
