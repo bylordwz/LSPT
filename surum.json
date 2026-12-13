@@ -1,8 +1,10 @@
 {
-    "surum":  "0.14.15",
-    "sha256":  "d3a3658069d69a764fb41d6ab2b57688178a8356b4f6e969741d823d8538e2ee",
-    "boyut":  1794560,
-    "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.15",
-    "notlar":  "Ikili AWC ses bankasi birlestirici: ARMAS Expert-W100 ana polis sirenleri + Turk Siren 2.0 112 Ambulans/Itfaiye ve eksik sesler tek vehicles.awc icinde otomatik birlesir (124 uyumlu mod tek seferde)."
+  "surum": "0.14.16",
+  "dosya": "LSPT.exe",
+  "indirme": "https://github.com/bylordwz/LSPT/releases/download/v0.14.16/LSPT.exe",
+  "sha256": "62F12880EF2B52B2DE3C4B8A2C02B0B4623C8957E4FC371E01C44338F17BFB57",
+  "boyut": 1835520,
+  "tarih": "2026-12-13",
+  "sayfa": "https://github.com/bylordwz/LSPT/releases/tag/v0.14.16",
+  "notlar": "Forests of San Andreas Revised (North + South) artik OpenIV olmadan tek LML paketinde kurulur (Hepsi 125 uyumlu mod); oyun loglarindan yakalanan eklenti/tus/dil/Police Tape/ortak hatalari icin kalici otomatik duzeltici (BilinenAyarDuzeltici) ve 30+ genel program/RPF7/AWC/gta5-mods Legacy/paralel kurulum hata duzeltmesi."
 }
