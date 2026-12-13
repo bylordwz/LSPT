@@ -1,8 +1,8 @@
 {
-    "surum":  "0.14.11",
-    "sha256":  "d939b251cebf5b979f200d7e51b279e81a06ba1b1d5ed3bb229720d699434e8d",
-    "boyut":  1770496,
+    "surum":  "0.14.12",
+    "sha256":  "d95dee4bf39f527d1c4c49d129247f91ba2c58fc03bf271751d4dedb6bfd2ea7",
+    "boyut":  1772032,
     "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.11",
-    "notlar":  "RAGE Plugin Hook cift enjeksiyon / RagePluginHook.log kilidi cokme korumasi, Alternatif Mod Secimi kutusu (Siren ve Polislik \u0026 MDT) ve 5-8 iscili paralel arsiv acma."
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.12",
+    "notlar":  "Sivil/yerli arac cakismalarinda (Togg T10X/T10F) otomatik Add-On aktarimi, RAGE Plugin Hook Log kilit cokme korumasi, Alternatif Mod Secimi kutusu (Siren ve Polislik \u0026 MDT) ve 5-8 iscili paralel arsiv acma."
 }
