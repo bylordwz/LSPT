@@ -1,8 +1,8 @@
 {
-    "surum":  "0.14.13",
-    "sha256":  "832a760de4fbf2e0b8809d96a4a1445b49794b2ea410a802f334fcf55a724d7e",
-    "boyut":  1777152,
+    "surum":  "0.14.14",
+    "sha256":  "af45625a557b84913356817edd2fe926764f1bc124ff1c9a55f42a605164d49e",
+    "boyut":  1784320,
     "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.13",
-    "notlar":  "ERR_GEN_ZLIB_2 (EUP \u003e16MB) cokme korumasi, LSPD/LSSD/NOOSE karakol Turk polisi override (karma/bozuk kiyafet duzeltmesi), toplu indirmede bagimli modlarin tek seferde kurulmasi ve Windows Defender Platform yolu."
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.14",
+    "notlar":  "EUP Serve \u0026 Rescue (112 Saglik \u0026 Itfaiye) artik OpenIV olmadan yerlesik RPF7 OPEN DLC derleyicisiyle LML + RageOpenV uzerinden tek tikla kurulur (123 uyumlu mod tek seferde)."
 }
