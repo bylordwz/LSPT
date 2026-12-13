@@ -1,13 +1,13 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.14
+# Los Santos Polis Teşkilatı (LSPT) 0.14.15
 
 GTA V LSPDFR polis modunu Radmin VPN üzerinden birlikte oynamak, Türk polis/jandarma/acil durum modlarını tek tıkla kurmak ve güncel tutmak için masaüstü aracı.
 
-## Güncel Sürüm: v0.14.14
+## Güncel Sürüm: v0.14.15
 
-**Yeni (0.14.14):**
-- **`EUP Serve & Rescue (112 Sağlık & İtfaiye)` OpenIV olmadan tek tıkla kurulum:** Sıfırdan `dlc.rpf` üreten `.oiv` paketleri artık yerleşik RPF7 `OPEN` derleyicisiyle doğrudan derlenip `LML + RageOpenV` üzerinden kurulur ve **Türk LSPD Paketi** ile **Hepsi** listesinde (`123` uyumlu mod) tek seferde iner.
-- **0.14.13:** `ERR_GEN_ZLIB_2` (`EUP` >16 MB) çökme koruması, `lspd`/`lssd`/`noose` karakol Türk Polisi override, paralel kurulumda bağımlı modların tek seferde tamamlanması ve Windows Defender Platform desteği.
+**Yeni (0.14.15):**
+- **İkili AWC ses bankası akıllı birleştirici (`ARMAS Expert-W100` + `Türk Siren Sesleri 2.0`):** İki siren modu artık çakışmaz ve birbirini silmez; ana EGM polis sirenleri **ARMAS Expert-W100** olarak kalır, ARMAS içinde bulunmayan 112 Ambulans, İtfaiye ve tamamlayıcı Türk sesleri ise `Türk Siren Sesleri 2.0` bankasından otomatik çekilip tek `vehicles.awc` dosyasında birleştirilir (biri kaldırılırsa diğerinin ham sesi geri döner). `Hepsi` artık `124` uyumlu mod.
+- **0.14.14:** Yerleşik RPF7 `OPEN` DLC derleyici ile `EUP Serve & Rescue (112 Sağlık & İtfaiye)` OpenIV olmadan tek tıkla kurulur.
 
-## Doğrulama (v0.14.14)
-- `LSPT.exe` boyut: `1784320` bayt
-- `LSPT.exe` SHA-256: `AF45625A557B84913356817EDD2FE926764F1BC124FF1C9A55F42A605164D49E`
+## Doğrulama (v0.14.15)
+- `LSPT.exe` boyut: `1794560` bayt
+- `LSPT.exe` SHA-256: `D3A3658069D69A764FB41D6AB2B57688178A8356B4F6E969741D823D8538E2EE`
