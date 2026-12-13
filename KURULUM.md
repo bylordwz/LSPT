@@ -1,4 +1,4 @@
-# Los Santos Polis Teşkilatı (LSPT) 0.14.7 — Kurulum
+# Los Santos Polis Teşkilatı (LSPT) 0.14.11 — Kurulum
 
 Bu klasörde üç dosya var:
 
@@ -20,6 +20,18 @@ sırayla kurar (EUP gibi büyük paketler uzun sürer; **Vazgeç** ile durdurabi
 (NaturalVision, OpenIV gibi) **Sayfayı aç**'tan kendin indirirsin; program onu İndirilenler'de bulur ve **Kur**'a
 basınca kurar. **Kaldır** her şeyi eski hâline getirir. Bir odaya bağlıyken katalog kapalıdır; oda sahibinin
 kurduğu modlar sana zaten iner.
+
+**Yeni (0.14.11):**
+- **RAGE Plugin Hook çift enjeksiyon / günlük dosyası kilidi çökme koruması:** `RAGEPluginHook.exe` GTA V'e bağlandıktan sonra yükleyici işlemini kapatıp oyun içinde çalışmaya devam ettiğinde, önceden **"LSPDFR'ı başlat"**a ikinci kez basılınca `Hook:InitializeLog()` açık olan `RagePluginHook.log` dosyasını silemeyip oyunu çökertiyordu (`0xe0434352`). Panel artık `RagePluginHook.log` kilidini de denetleyerek ikinci başlatmayı engelleyip uyarı verir.
+
+**Yeni (0.14.10):**
+- **Toplu indirme içinde "Alternatif Mod Seçimi" kutusu (`Siren` ve `Polislik & MDT`):** `Türk Siren Sesleri 2.0` ↔ `ARMAS Expert-W100 siren` ile `Stop The Ped + Ultimate Backup + CompuLite` ↔ `Policing Redefined + External Police Computer` artık sarı *"Çakıştığı için atlananlar"* uyarısı olarak kenara atılmaz; toplu indirme penceresinde koyu açılır seçim kutusuyla sunulur ve diğer tarafa geçildiğinde mevcut eski alternatif otomatik kaldırılıp seçilen mod grubu kurulur.
+
+**Yeni (0.14.9):**
+- **`Çarşı ve Mahalle Bekçisi`, `Fiat Egea Polis ve Jandarma`, `Opel Insignia 2016 Yeni Türk Polisi` artık atlanmaz:** Önceden çakışma nedeniyle atlanan bu Türk ped ve araçları artık *Trafik Polisi*, *Fiat Egea Polis (V3)* ve *Opel Insignia Türk Polisi* ile birlikte farklı boş birimlere / boş araç slotlarına veya otomatik Add-On'a (`egeajnd`, `insignia2`) taşınarak birlikte kurulur. `Çakıştığı için atlananlar` listesinde yalnız gerçekten uyumsuz olan siren/STP/MDT alternatifleri (`ARMAS Siren`, `Policing Redefined`, `External Police Computer`) kalır.
+
+**Yeni (0.14.8):**
+- **Eşzamanlı (`5`–`8` işçili) virüs tarama & arşiv açma havuzu:** Toplu kurulumda yalnızca indirmeler değil, indirilen veya depoda hazır bekleyen arşivlerin virüs taraması ve `acilan\` içine açılması da bilgisayarın donanım gücüne göre (`5` işçiyle, güçlü PC'de `8`'e kadar) eşzamanlı çalışır; tekil oyun kopyalayıcısı beklemeden hazır modları art arda oyun klasörüne yerleştirir.
 
 **Yeni (0.14.7):**
 - **Çakışan Türk Polis Pedlerini silmeden farklı polis birimine aktarma (`s_m_y_cop_01` → `s_m_y_ranger_01`, `s_m_m_fibsec_01`, `s_m_m_ciasec_01` vb.):** *Yeni Türk Polisleri (TEM / Narkotik / Asayiş)* ve *Polis Asayiş Şube* gibi aynı `s_m_y_cop_01` karakterini kullanan Türk polis pedlerinden biri kurulu iken diğerini kurduğunuzda artık "eski ped kaldırılsın mı?" diye sormaz; ikincisi boş bir polis/birim karakterine otomatik aktarılır (toplu indirmede **Toplu mod seçimi** içinde farklı boş birimler dağıtılır) ve `lspdfr\data\custom\agency_lspt_tr.xml` her iki pedi birlikte oyuna bağlar.

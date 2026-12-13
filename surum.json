@@ -1,8 +1,8 @@
 {
-    "surum":  "0.14.7",
-    "sha256":  "db37add2f45996f708ee1d2ac6581094dd7129146b163ddd4c45098afc46224d",
-    "boyut":  1733632,
+    "surum":  "0.14.11",
+    "sha256":  "d939b251cebf5b979f200d7e51b279e81a06ba1b1d5ed3bb229720d699434e8d",
+    "boyut":  1770496,
     "dosya":  "LSPT.exe",
-    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.7",
-    "notlar":  "Cakisan Turk polis pedlerini silmeden farkli polis birimine aktarma (s_m_y_ranger_01 vb.) ve agency_lspt_tr.xml baglantisi."
+    "yayin":  "https://github.com/bylordwz/LSPT/releases/tag/v0.14.11",
+    "notlar":  "RAGE Plugin Hook cift enjeksiyon / RagePluginHook.log kilidi cokme korumasi, Alternatif Mod Secimi kutusu (Siren ve Polislik \u0026 MDT) ve 5-8 iscili paralel arsiv acma."
 }
